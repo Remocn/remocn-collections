@@ -1,7 +1,19 @@
 import type { Demo } from "./types";
+import {
+  IntroducingNeonDemo,
+  INTRODUCING_NEON_DURATION,
+} from "./introducing-neon";
+import {
+  IntroducingRemocnStudioDemo,
+  INTRODUCING_REMOCN_STUDIO_DURATION,
+} from "./introducing-remocn-studio";
 import { JitterCheckDemo, JITTER_CHECK_DURATION } from "./jitter-check";
 import { JitterCheckBgDemo, JITTER_CHECK_BG_DURATION } from "./jitter-check-bg";
 import { getCatalogEntry } from "./catalog";
+import {
+  IntroducingOpus5Demo,
+  INTRODUCING_OPUS_5_DURATION,
+} from "./introducing-opus-5";
 import { AiAndSocialDemo, AI_AND_SOCIAL_DURATION } from "./ai-and-social";
 import { SignupFlowDemo } from "./signup-flow";
 import { ChangelogDemo, CHANGELOG_DURATION } from "./changelog";
@@ -123,6 +135,24 @@ import {
 export * from "./types";
 
 export const demos: Demo[] = [
+  {
+    ...getCatalogEntry("introducing-neon"),
+    component: IntroducingNeonDemo,
+    durationInFrames: INTRODUCING_NEON_DURATION,
+    defaultProps: {},
+  },
+  {
+    ...getCatalogEntry("introducing-remocn-studio"),
+    component: IntroducingRemocnStudioDemo,
+    durationInFrames: INTRODUCING_REMOCN_STUDIO_DURATION,
+    defaultProps: {},
+  },
+  {
+    ...getCatalogEntry("introducing-opus-5"),
+    component: IntroducingOpus5Demo,
+    durationInFrames: INTRODUCING_OPUS_5_DURATION,
+    defaultProps: {},
+  },
   {
     ...getCatalogEntry("router-rebuild"),
     component: RouterRebuildDemo,

@@ -466,6 +466,46 @@
     ],
     "usesShaders": false
   },
+  "introducing-neon": {
+    "graph": [
+      "src/components/remocn/slide-swap.tsx",
+      "src/demos/introducing-neon/aurora.tsx",
+      "src/demos/introducing-neon/console.tsx",
+      "src/demos/introducing-neon/dot-matrix.tsx",
+      "src/demos/introducing-neon/index.tsx",
+      "src/demos/introducing-neon/logo.tsx",
+      "src/demos/introducing-neon/motion.ts",
+      "src/demos/introducing-neon/primitives.tsx",
+      "src/demos/introducing-neon/spectrum.tsx",
+      "src/demos/introducing-neon/theme.ts",
+      "src/demos/introducing-neon/tilt.tsx",
+      "src/demos/introducing-neon/transitions.tsx"
+    ],
+    "ownFiles": [
+      "src/demos/introducing-neon/aurora.tsx",
+      "src/demos/introducing-neon/console.tsx",
+      "src/demos/introducing-neon/dot-matrix.tsx",
+      "src/demos/introducing-neon/index.tsx",
+      "src/demos/introducing-neon/logo.tsx",
+      "src/demos/introducing-neon/motion.ts",
+      "src/demos/introducing-neon/primitives.tsx",
+      "src/demos/introducing-neon/spectrum.tsx",
+      "src/demos/introducing-neon/theme.ts",
+      "src/demos/introducing-neon/tilt.tsx",
+      "src/demos/introducing-neon/transitions.tsx"
+    ],
+    "remocnComponents": [
+      "slide-swap"
+    ],
+    "npmPackages": [
+      "@remotion/google-fonts",
+      "@remotion/transitions",
+      "react",
+      "remotion"
+    ],
+    "assets": [],
+    "usesShaders": false
+  },
   "introducing-nextjs": {
     "graph": [
       "src/components/remocn/caret.tsx",
@@ -517,6 +557,35 @@
     ],
     "assets": [],
     "usesShaders": true
+  },
+  "introducing-opus-5": {
+    "graph": [
+      "src/components/remocn/slide-swap.tsx",
+      "src/components/remocn/spring-settle.tsx",
+      "src/components/remocn/transition-rail.tsx",
+      "src/demos/introducing-opus-5/index.tsx",
+      "src/demos/introducing-opus-5/logo.tsx",
+      "src/demos/introducing-opus-5/motion.ts",
+      "src/demos/introducing-opus-5/theme.ts"
+    ],
+    "ownFiles": [
+      "src/demos/introducing-opus-5/index.tsx",
+      "src/demos/introducing-opus-5/logo.tsx",
+      "src/demos/introducing-opus-5/motion.ts",
+      "src/demos/introducing-opus-5/theme.ts"
+    ],
+    "remocnComponents": [
+      "slide-swap",
+      "spring-settle",
+      "transition-rail"
+    ],
+    "npmPackages": [
+      "@remotion/fonts",
+      "react",
+      "remotion"
+    ],
+    "assets": [],
+    "usesShaders": false
   },
   "introducing-prisma": {
     "graph": [
@@ -648,6 +717,37 @@
     ],
     "assets": [],
     "usesShaders": true
+  },
+  "introducing-remocn-studio": {
+    "graph": [
+      "src/components/remocn/focus-pull.tsx",
+      "src/components/remocn/push-through.tsx",
+      "src/demos/introducing-remocn-studio/chrome.tsx",
+      "src/demos/introducing-remocn-studio/index.tsx",
+      "src/demos/introducing-remocn-studio/logo.tsx",
+      "src/demos/introducing-remocn-studio/pane-split.tsx",
+      "src/demos/introducing-remocn-studio/theme.ts",
+      "src/demos/introducing-vercel/seamless-zoom.tsx"
+    ],
+    "ownFiles": [
+      "src/demos/introducing-remocn-studio/chrome.tsx",
+      "src/demos/introducing-remocn-studio/index.tsx",
+      "src/demos/introducing-remocn-studio/logo.tsx",
+      "src/demos/introducing-remocn-studio/pane-split.tsx",
+      "src/demos/introducing-remocn-studio/theme.ts"
+    ],
+    "remocnComponents": [
+      "focus-pull",
+      "push-through"
+    ],
+    "npmPackages": [
+      "@remotion/google-fonts",
+      "@remotion/transitions",
+      "react",
+      "remotion"
+    ],
+    "assets": [],
+    "usesShaders": false
   },
   "introducing-shadcn": {
     "graph": [
@@ -1502,6 +1602,25 @@
     ],
     "usesShaders": false
   },
+  "router-rebuild": {
+    "graph": [
+      "src/components/remocn/spring-settle.tsx",
+      "src/demos/router-rebuild/index.tsx"
+    ],
+    "ownFiles": [
+      "src/demos/router-rebuild/index.tsx"
+    ],
+    "remocnComponents": [
+      "spring-settle"
+    ],
+    "npmPackages": [
+      "@remotion/google-fonts",
+      "react",
+      "remotion"
+    ],
+    "assets": [],
+    "usesShaders": false
+  },
   "shadcn-aria": {
     "graph": [
       "src/components/remocn/push-through.tsx",
@@ -1794,6 +1913,32 @@
     ],
     "assets": [],
     "usesShaders": false
+  },
+  "sponsor-21st": {
+    "graph": [
+      "src/components/remocn/blur-out-up.tsx",
+      "src/components/remocn/shader-mesh-gradient.tsx",
+      "src/components/remocn/shader-smoke-ring.tsx",
+      "src/components/remocn/soft-blur-in.tsx",
+      "src/demos/sponsor-21st/index.tsx"
+    ],
+    "ownFiles": [
+      "src/demos/sponsor-21st/index.tsx"
+    ],
+    "remocnComponents": [
+      "blur-out-up",
+      "shader-mesh-gradient",
+      "shader-smoke-ring",
+      "soft-blur-in"
+    ],
+    "npmPackages": [
+      "@paper-design/shaders-react",
+      "@remotion/google-fonts",
+      "react",
+      "remotion"
+    ],
+    "assets": [],
+    "usesShaders": true
   },
   "sponsor-canadian-ai": {
     "graph": [
@@ -2100,6 +2245,30 @@
       "tegami-banner.png",
       "tegami-logo.png"
     ],
+    "usesShaders": false
+  },
+  "transition-lab": {
+    "graph": [
+      "src/components/remocn/slide-swap.tsx",
+      "src/components/remocn/spring-settle.tsx",
+      "src/components/remocn/transition-rail.tsx",
+      "src/demos/transition-lab/index.tsx"
+    ],
+    "ownFiles": [
+      "src/demos/transition-lab/index.tsx"
+    ],
+    "remocnComponents": [
+      "slide-swap",
+      "spring-settle",
+      "transition-rail"
+    ],
+    "npmPackages": [
+      "@remotion/google-fonts",
+      "react",
+      "remotion",
+      "zod"
+    ],
+    "assets": [],
     "usesShaders": false
   },
   "typography": {

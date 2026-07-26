@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1784741875383,
+  "lastScanned": 1784918093286,
   "projectRoot": "/Users/dev_wandry/projects/opensource/remocn-demo",
   "techStack": {
     "languages": [
@@ -42,7 +42,7 @@
     "runtime": null
   },
   "build": {
-    "buildCommand": "cd /Users/dev_wandry/projects/opensource/remocn-demo\nnpx tsc --noEmit -p tsconfig.json 2>&1 | grep -E \"sponsor-21st|error TS\" | head; echo \"TSC_DONE\"\nnpx remotionb still src/remotion/index.ts sponsor-21st scratch-out/s21/outro2_720.png --frame=720 --gl=angle >/dev/null 2>&1 && echo \"ok 720\" || echo \"FAIL\"; echo DONE",
+    "buildCommand": "npm run lint 2>&1 | grep -A2 -E \"opus-5\" || echo \"lint clean\"; npx tsc --noEmit -p tsconfig.json 2>&1 | grep -c \"opus-5\" || echo \"0 type errors\"",
     "testCommand": null,
     "lintCommand": "npm run lint",
     "devCommand": "npm run dev",
@@ -76,8 +76,8 @@
     "out": {
       "path": "out",
       "purpose": "Build output",
-      "fileCount": 59,
-      "lastAccessed": 1784741875321,
+      "fileCount": 62,
+      "lastAccessed": 1784918093244,
       "keyFiles": [
         "agent-skill.mp4",
         "agent-skills.mp4",
@@ -90,7 +90,7 @@
       "path": "public",
       "purpose": "Public files",
       "fileCount": 19,
-      "lastAccessed": 1784741875324,
+      "lastAccessed": 1784918093258,
       "keyFiles": [
         "bg.png",
         "emoji.gif",
@@ -103,7 +103,7 @@
       "path": "scratch-out",
       "purpose": null,
       "fileCount": 874,
-      "lastAccessed": 1784741875350,
+      "lastAccessed": 1784918093261,
       "keyFiles": [
         "aria-0030.png",
         "aria-0080.png",
@@ -116,7 +116,7 @@
       "path": "scripts",
       "purpose": "Build/utility scripts",
       "fileCount": 7,
-      "lastAccessed": 1784741875352,
+      "lastAccessed": 1784918093262,
       "keyFiles": [
         "build-registry.mjs",
         "frames.mjs",
@@ -129,14 +129,14 @@
       "path": "src",
       "purpose": "Source code",
       "fileCount": 0,
-      "lastAccessed": 1784741875352,
+      "lastAccessed": 1784918093262,
       "keyFiles": []
     },
     "styles": {
       "path": "styles",
       "purpose": null,
       "fileCount": 1,
-      "lastAccessed": 1784741875353,
+      "lastAccessed": 1784918093262,
       "keyFiles": [
         "global.css"
       ]
@@ -145,7 +145,7 @@
       "path": "tegami-launch",
       "purpose": null,
       "fileCount": 2,
-      "lastAccessed": 1784741875355,
+      "lastAccessed": 1784918093263,
       "keyFiles": [
         "SCRIPT.md",
         "STORYBOARD.md"
@@ -155,14 +155,14 @@
       "path": "types",
       "purpose": "Type definitions",
       "fileCount": 0,
-      "lastAccessed": 1784741875355,
+      "lastAccessed": 1784918093264,
       "keyFiles": []
     },
     "src/app": {
       "path": "src/app",
       "purpose": "Application code",
       "fileCount": 2,
-      "lastAccessed": 1784741875362,
+      "lastAccessed": 1784918093268,
       "keyFiles": [
         "layout.tsx",
         "page.tsx"
@@ -172,7 +172,7 @@
       "path": "src/components",
       "purpose": "UI components",
       "fileCount": 11,
-      "lastAccessed": 1784741875364,
+      "lastAccessed": 1784918093269,
       "keyFiles": [
         "app-sidebar.tsx",
         "code-block-command.tsx",
@@ -183,14 +183,14 @@
       "path": "src/helpers",
       "purpose": "Helper functions",
       "fileCount": 0,
-      "lastAccessed": 1784741875366,
+      "lastAccessed": 1784918093269,
       "keyFiles": []
     },
     "src/lib": {
       "path": "src/lib",
       "purpose": "Library code",
       "fileCount": 5,
-      "lastAccessed": 1784741875368,
+      "lastAccessed": 1784918093269,
       "keyFiles": [
         "demo-assets.ts",
         "demo-page-data.ts",
@@ -201,7 +201,7 @@
       "path": "src/types",
       "purpose": "Type definitions",
       "fileCount": 1,
-      "lastAccessed": 1784741875370,
+      "lastAccessed": 1784918093269,
       "keyFiles": [
         "culori.d.ts"
       ]
@@ -209,303 +209,75 @@
   },
   "hotPaths": [
     {
-      "path": "src/demos/sponsor-21st/index.tsx",
-      "accessCount": 52,
-      "lastAccessed": 1784798459188,
+      "path": "src/demos/introducing-opus-5/index.tsx",
+      "accessCount": 26,
+      "lastAccessed": 1784922033047,
       "type": "file"
     },
     {
-      "path": "src/demos/introducing-shadscan/terminal.tsx",
-      "accessCount": 19,
-      "lastAccessed": 1784747140732,
+      "path": "src/demos/introducing-opus-5/theme.ts",
+      "accessCount": 4,
+      "lastAccessed": 1784923352747,
       "type": "file"
     },
     {
-      "path": "src/demos/catalog.ts",
-      "accessCount": 12,
-      "lastAccessed": 1784816177583,
+      "path": "src/demos/introducing-opus-5/motion.ts",
+      "accessCount": 2,
+      "lastAccessed": 1784921831579,
       "type": "file"
     },
     {
-      "path": "src/demos/introducing-shadscan/index.tsx",
-      "accessCount": 8,
-      "lastAccessed": 1784747146955,
-      "type": "file"
-    },
-    {
-      "path": "src/remotion/Root.tsx",
-      "accessCount": 6,
-      "lastAccessed": 1784815118941,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/index.ts",
-      "accessCount": 5,
-      "lastAccessed": 1784816180416,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/introducing-shadscan/theme.ts",
-      "accessCount": 3,
-      "lastAccessed": 1784744448054,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/introducing-shadscan/logo.tsx",
-      "accessCount": 3,
-      "lastAccessed": 1784744470889,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/sponsor-reui/index.tsx",
-      "accessCount": 3,
-      "lastAccessed": 1784796468836,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/introducing-shadscan/STORYBOARD.md",
+      "path": "src/components/remocn/spring-settle.tsx",
       "accessCount": 1,
-      "lastAccessed": 1784741951408,
+      "lastAccessed": 1784918454669,
       "type": "file"
     },
     {
-      "path": "src/demos/introducing-shadscan/SCRIPT.md",
+      "path": "src/components/remocn/slide-swap.tsx",
       "accessCount": 1,
-      "lastAccessed": 1784741952180,
+      "lastAccessed": 1784918454735,
       "type": "file"
     },
     {
-      "path": "src/components/remocn/ascii-dissolve.tsx",
+      "path": "src/components/remocn/transition-rail.tsx",
       "accessCount": 1,
-      "lastAccessed": 1784741991072,
+      "lastAccessed": 1784918464974,
       "type": "file"
     },
     {
-      "path": "src/demos/demo-meta.json",
+      "path": "src/demos/introducing-opus-5/STORYBOARD.md",
       "accessCount": 1,
-      "lastAccessed": 1784742416439,
+      "lastAccessed": 1784918963802,
       "type": "file"
     },
     {
-      "path": "src/components/remocn/claude-code.tsx",
+      "path": "src/demos/introducing-opus-5/SCRIPT.md",
       "accessCount": 1,
-      "lastAccessed": 1784744345731,
+      "lastAccessed": 1784918975325,
       "type": "file"
     },
     {
-      "path": "src/demos/sponsor-reui/prompt.md",
+      "path": "src/thumbnails/index.ts",
       "accessCount": 1,
-      "lastAccessed": 1784791206636,
+      "lastAccessed": 1784923150487,
       "type": "file"
     },
     {
-      "path": "src/demos/sponsor-reactbits/prompt.md",
+      "path": "src/thumbnails/kit.tsx",
       "accessCount": 1,
-      "lastAccessed": 1784791207649,
+      "lastAccessed": 1784923150754,
       "type": "file"
     },
     {
-      "path": "src/demos/sponsor-reactbits/index.tsx",
+      "path": "src/thumbnails/shadcn-aria.tsx",
       "accessCount": 1,
-      "lastAccessed": 1784791223228,
+      "lastAccessed": 1784923157938,
       "type": "file"
     },
     {
-      "path": "src/demos/sponsor-21st/frame.md",
+      "path": "src/thumbnails/introducing-opus-5.tsx",
       "accessCount": 1,
-      "lastAccessed": 1784791644165,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/sponsor-21st/STORYBOARD.md",
-      "accessCount": 1,
-      "lastAccessed": 1784791703410,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/sponsor-21st/SCRIPT.md",
-      "accessCount": 1,
-      "lastAccessed": 1784791720848,
-      "type": "file"
-    },
-    {
-      "path": "src/components/remocn/shader-mesh-gradient.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1784791820663,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f200.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792436215,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f118.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792531177,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f250.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792532243,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f330.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792532734,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f422.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792532987,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f30.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792603110,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f498.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792603602,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f574.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792604104,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f736.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792604754,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/f330b.png",
-      "accessCount": 1,
-      "lastAccessed": 1784792683495,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v2_40.png",
-      "accessCount": 1,
-      "lastAccessed": 1784793957925,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v2_72.png",
-      "accessCount": 1,
-      "lastAccessed": 1784793958462,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v2_105.png",
-      "accessCount": 1,
-      "lastAccessed": 1784793958984,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v2_200.png",
-      "accessCount": 1,
-      "lastAccessed": 1784793959453,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v2_354.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794017347,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v2_504.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794017757,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v2_654.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794018248,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v2_724.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794018862,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v3_105.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794200371,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v3_200.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794201268,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v3_504.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794201758,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/v3_724.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794202166,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/r_94.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794780956,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/r_114.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794781970,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/r_148.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794782579,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/r_358.png",
-      "accessCount": 1,
-      "lastAccessed": 1784794782986,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/c_100.png",
-      "accessCount": 1,
-      "lastAccessed": 1784795831487,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/c_116.png",
-      "accessCount": 1,
-      "lastAccessed": 1784795832139,
-      "type": "file"
-    },
-    {
-      "path": "scratch-out/s21/c_128.png",
-      "accessCount": 1,
-      "lastAccessed": 1784795832321,
+      "lastAccessed": 1784923379720,
       "type": "file"
     }
   ],

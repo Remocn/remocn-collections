@@ -3,6 +3,8 @@
 // frame lands on a dark cut. Refresh against `npx remotion compositions`
 // when durations change.
 export const FRAMES = {
+  // the whole window, transcript resolved, preview playing the film itself
+  "introducing-remocn-studio": 800,
   "ai-and-social": 755,
   "shadcn-aria": 412,
   "agent-skill": 545,
