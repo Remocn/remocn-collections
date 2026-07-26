@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1784918093286,
+  "lastScanned": 1785090946800,
   "projectRoot": "/Users/dev_wandry/projects/opensource/remocn-demo",
   "techStack": {
     "languages": [
@@ -42,7 +42,7 @@
     "runtime": null
   },
   "build": {
-    "buildCommand": "npm run lint 2>&1 | grep -A2 -E \"opus-5\" || echo \"lint clean\"; npx tsc --noEmit -p tsconfig.json 2>&1 | grep -c \"opus-5\" || echo \"0 type errors\"",
+    "buildCommand": "git stash push -u -q && npx tsc --noEmit 2>&1 | grep -c \"error TS\"; echo \"--- restoring ---\"; git stash pop -q && git status --short | head",
     "testCommand": null,
     "lintCommand": "npm run lint",
     "devCommand": "npm run dev",
@@ -76,8 +76,8 @@
     "out": {
       "path": "out",
       "purpose": "Build output",
-      "fileCount": 62,
-      "lastAccessed": 1784918093244,
+      "fileCount": 65,
+      "lastAccessed": 1785090946738,
       "keyFiles": [
         "agent-skill.mp4",
         "agent-skills.mp4",
@@ -90,7 +90,7 @@
       "path": "public",
       "purpose": "Public files",
       "fileCount": 19,
-      "lastAccessed": 1784918093258,
+      "lastAccessed": 1785090946741,
       "keyFiles": [
         "bg.png",
         "emoji.gif",
@@ -102,21 +102,21 @@
     "scratch-out": {
       "path": "scratch-out",
       "purpose": null,
-      "fileCount": 874,
-      "lastAccessed": 1784918093261,
+      "fileCount": 972,
+      "lastAccessed": 1785090946770,
       "keyFiles": [
-        "aria-0030.png",
-        "aria-0080.png",
-        "aria-0170.png",
-        "aria-0210.png",
-        "aria-0280.png"
+        "a745.png",
+        "a800.png",
+        "a870.png",
+        "acts.png",
+        "acts2.png"
       ]
     },
     "scripts": {
       "path": "scripts",
       "purpose": "Build/utility scripts",
-      "fileCount": 7,
-      "lastAccessed": 1784918093262,
+      "fileCount": 8,
+      "lastAccessed": 1785090946772,
       "keyFiles": [
         "build-registry.mjs",
         "frames.mjs",
@@ -129,14 +129,14 @@
       "path": "src",
       "purpose": "Source code",
       "fileCount": 0,
-      "lastAccessed": 1784918093262,
+      "lastAccessed": 1785090946772,
       "keyFiles": []
     },
     "styles": {
       "path": "styles",
       "purpose": null,
       "fileCount": 1,
-      "lastAccessed": 1784918093262,
+      "lastAccessed": 1785090946773,
       "keyFiles": [
         "global.css"
       ]
@@ -145,7 +145,7 @@
       "path": "tegami-launch",
       "purpose": null,
       "fileCount": 2,
-      "lastAccessed": 1784918093263,
+      "lastAccessed": 1785090946773,
       "keyFiles": [
         "SCRIPT.md",
         "STORYBOARD.md"
@@ -155,14 +155,14 @@
       "path": "types",
       "purpose": "Type definitions",
       "fileCount": 0,
-      "lastAccessed": 1784918093264,
+      "lastAccessed": 1785090946773,
       "keyFiles": []
     },
     "src/app": {
       "path": "src/app",
       "purpose": "Application code",
       "fileCount": 2,
-      "lastAccessed": 1784918093268,
+      "lastAccessed": 1785090946777,
       "keyFiles": [
         "layout.tsx",
         "page.tsx"
@@ -172,7 +172,7 @@
       "path": "src/components",
       "purpose": "UI components",
       "fileCount": 11,
-      "lastAccessed": 1784918093269,
+      "lastAccessed": 1785090946778,
       "keyFiles": [
         "app-sidebar.tsx",
         "code-block-command.tsx",
@@ -183,14 +183,14 @@
       "path": "src/helpers",
       "purpose": "Helper functions",
       "fileCount": 0,
-      "lastAccessed": 1784918093269,
+      "lastAccessed": 1785090946778,
       "keyFiles": []
     },
     "src/lib": {
       "path": "src/lib",
       "purpose": "Library code",
       "fileCount": 5,
-      "lastAccessed": 1784918093269,
+      "lastAccessed": 1785090946779,
       "keyFiles": [
         "demo-assets.ts",
         "demo-page-data.ts",
@@ -201,7 +201,7 @@
       "path": "src/types",
       "purpose": "Type definitions",
       "fileCount": 1,
-      "lastAccessed": 1784918093269,
+      "lastAccessed": 1785090946779,
       "keyFiles": [
         "culori.d.ts"
       ]
@@ -218,6 +218,12 @@
       "path": "src/demos/introducing-opus-5/theme.ts",
       "accessCount": 4,
       "lastAccessed": 1784923352747,
+      "type": "file"
+    },
+    {
+      "path": "src/demos/index.ts",
+      "accessCount": 4,
+      "lastAccessed": 1785091261553,
       "type": "file"
     },
     {
@@ -278,6 +284,12 @@
       "path": "src/thumbnails/introducing-opus-5.tsx",
       "accessCount": 1,
       "lastAccessed": 1784923379720,
+      "type": "file"
+    },
+    {
+      "path": "src/demos/catalog.ts",
+      "accessCount": 1,
+      "lastAccessed": 1785091254891,
       "type": "file"
     }
   ],

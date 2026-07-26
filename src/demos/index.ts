@@ -1,9 +1,5 @@
 import type { Demo } from "./types";
 import {
-  IntroducingNeonDemo,
-  INTRODUCING_NEON_DURATION,
-} from "./introducing-neon";
-import {
   IntroducingRemocnStudioDemo,
   INTRODUCING_REMOCN_STUDIO_DURATION,
 } from "./introducing-remocn-studio";
@@ -135,12 +131,6 @@ import {
 export * from "./types";
 
 export const demos: Demo[] = [
-  {
-    ...getCatalogEntry("introducing-neon"),
-    component: IntroducingNeonDemo,
-    durationInFrames: INTRODUCING_NEON_DURATION,
-    defaultProps: {},
-  },
   {
     ...getCatalogEntry("introducing-remocn-studio"),
     component: IntroducingRemocnStudioDemo,

@@ -466,46 +466,6 @@
     ],
     "usesShaders": false
   },
-  "introducing-neon": {
-    "graph": [
-      "src/components/remocn/slide-swap.tsx",
-      "src/demos/introducing-neon/aurora.tsx",
-      "src/demos/introducing-neon/console.tsx",
-      "src/demos/introducing-neon/dot-matrix.tsx",
-      "src/demos/introducing-neon/index.tsx",
-      "src/demos/introducing-neon/logo.tsx",
-      "src/demos/introducing-neon/motion.ts",
-      "src/demos/introducing-neon/primitives.tsx",
-      "src/demos/introducing-neon/spectrum.tsx",
-      "src/demos/introducing-neon/theme.ts",
-      "src/demos/introducing-neon/tilt.tsx",
-      "src/demos/introducing-neon/transitions.tsx"
-    ],
-    "ownFiles": [
-      "src/demos/introducing-neon/aurora.tsx",
-      "src/demos/introducing-neon/console.tsx",
-      "src/demos/introducing-neon/dot-matrix.tsx",
-      "src/demos/introducing-neon/index.tsx",
-      "src/demos/introducing-neon/logo.tsx",
-      "src/demos/introducing-neon/motion.ts",
-      "src/demos/introducing-neon/primitives.tsx",
-      "src/demos/introducing-neon/spectrum.tsx",
-      "src/demos/introducing-neon/theme.ts",
-      "src/demos/introducing-neon/tilt.tsx",
-      "src/demos/introducing-neon/transitions.tsx"
-    ],
-    "remocnComponents": [
-      "slide-swap"
-    ],
-    "npmPackages": [
-      "@remotion/google-fonts",
-      "@remotion/transitions",
-      "react",
-      "remotion"
-    ],
-    "assets": [],
-    "usesShaders": false
-  },
   "introducing-nextjs": {
     "graph": [
       "src/components/remocn/caret.tsx",
