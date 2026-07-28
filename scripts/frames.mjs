@@ -3,6 +3,8 @@
 // frame lands on a dark cut. Refresh against `npx remotion compositions`
 // when durations change.
 export const FRAMES = {
+  // the NEON lockup fully assembled on the lit aurora field
+  "sponsor-neon": 100,
   // the whole window, transcript resolved, preview playing the film itself
   "introducing-remocn-studio": 800,
   "ai-and-social": 755,
@@ -48,3 +50,13 @@ export const FRAMES = {
   "changelog": 240,
   "signup-flow": 115,
 };
+
+// Demos that do not use the 1280x720 house stage. Both generators derive their
+// --scale from this so every thumbnail still lands on 640x360 and every OG
+// image on 1200x675, whatever the composition's native size. Empty today —
+// every demo here is 1280x720 — but the generators go through `widthOf`, so
+// the next off-stage demo only needs an entry.
+export const WIDTHS = {};
+
+export const DEFAULT_WIDTH = 1280;
+export const widthOf = (id) => WIDTHS[id] ?? DEFAULT_WIDTH;

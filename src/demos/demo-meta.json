@@ -1,4 +1,54 @@
 {
+  "Intro-launchfast": {
+    "graph": [
+      "src/demos/Intro-launchfast/index.tsx",
+      "src/demos/Intro-launchfast/src/Main.tsx",
+      "src/demos/Intro-launchfast/src/cut.tsx",
+      "src/demos/Intro-launchfast/src/film.tsx",
+      "src/demos/Intro-launchfast/src/fonts.ts",
+      "src/demos/Intro-launchfast/src/logo.tsx",
+      "src/demos/Intro-launchfast/src/motion.ts",
+      "src/demos/Intro-launchfast/src/providers.ts",
+      "src/demos/Intro-launchfast/src/scenes/board.tsx",
+      "src/demos/Intro-launchfast/src/scenes/frameworks.tsx",
+      "src/demos/Intro-launchfast/src/scenes/launch.tsx",
+      "src/demos/Intro-launchfast/src/scenes/outro.tsx",
+      "src/demos/Intro-launchfast/src/scenes/price.tsx",
+      "src/demos/Intro-launchfast/src/scenes/rating.tsx",
+      "src/demos/Intro-launchfast/src/scenes/reveal.tsx",
+      "src/demos/Intro-launchfast/src/scenes/swap.tsx",
+      "src/demos/Intro-launchfast/src/stage.tsx",
+      "src/demos/Intro-launchfast/src/theme.ts"
+    ],
+    "ownFiles": [
+      "src/demos/Intro-launchfast/index.tsx",
+      "src/demos/Intro-launchfast/src/Main.tsx",
+      "src/demos/Intro-launchfast/src/cut.tsx",
+      "src/demos/Intro-launchfast/src/film.tsx",
+      "src/demos/Intro-launchfast/src/fonts.ts",
+      "src/demos/Intro-launchfast/src/logo.tsx",
+      "src/demos/Intro-launchfast/src/motion.ts",
+      "src/demos/Intro-launchfast/src/providers.ts",
+      "src/demos/Intro-launchfast/src/scenes/board.tsx",
+      "src/demos/Intro-launchfast/src/scenes/frameworks.tsx",
+      "src/demos/Intro-launchfast/src/scenes/launch.tsx",
+      "src/demos/Intro-launchfast/src/scenes/outro.tsx",
+      "src/demos/Intro-launchfast/src/scenes/price.tsx",
+      "src/demos/Intro-launchfast/src/scenes/rating.tsx",
+      "src/demos/Intro-launchfast/src/scenes/reveal.tsx",
+      "src/demos/Intro-launchfast/src/scenes/swap.tsx",
+      "src/demos/Intro-launchfast/src/stage.tsx",
+      "src/demos/Intro-launchfast/src/theme.ts"
+    ],
+    "remocnComponents": [],
+    "npmPackages": [
+      "@remotion/google-fonts",
+      "react",
+      "remotion"
+    ],
+    "assets": [],
+    "usesShaders": false
+  },
   "agent-skill": {
     "graph": [
       "src/components/remocn/line-by-line-slide.tsx",
@@ -464,6 +514,57 @@
     "assets": [
       "bg.png"
     ],
+    "usesShaders": false
+  },
+  "introducing-launchfa": {
+    "graph": [
+      "src/demos/introducing-launchfa/index.tsx",
+      "src/demos/introducing-launchfa/src/Main.tsx",
+      "src/demos/introducing-launchfa/src/logo.tsx",
+      "src/demos/introducing-launchfa/src/measure.ts",
+      "src/demos/introducing-launchfa/src/motion.ts",
+      "src/demos/introducing-launchfa/src/providers.ts",
+      "src/demos/introducing-launchfa/src/scenes/count.tsx",
+      "src/demos/introducing-launchfa/src/scenes/hook.tsx",
+      "src/demos/introducing-launchfa/src/scenes/outro.tsx",
+      "src/demos/introducing-launchfa/src/scenes/positioning.tsx",
+      "src/demos/introducing-launchfa/src/scenes/price.tsx",
+      "src/demos/introducing-launchfa/src/scenes/reveal.tsx",
+      "src/demos/introducing-launchfa/src/scenes/swap.tsx",
+      "src/demos/introducing-launchfa/src/scenes/week.tsx",
+      "src/demos/introducing-launchfa/src/stage.tsx",
+      "src/demos/introducing-launchfa/src/theme.ts",
+      "src/demos/introducing-launchfa/src/transitions.tsx",
+      "src/demos/introducing-launchfa/src/type.tsx"
+    ],
+    "ownFiles": [
+      "src/demos/introducing-launchfa/index.tsx",
+      "src/demos/introducing-launchfa/src/Main.tsx",
+      "src/demos/introducing-launchfa/src/logo.tsx",
+      "src/demos/introducing-launchfa/src/measure.ts",
+      "src/demos/introducing-launchfa/src/motion.ts",
+      "src/demos/introducing-launchfa/src/providers.ts",
+      "src/demos/introducing-launchfa/src/scenes/count.tsx",
+      "src/demos/introducing-launchfa/src/scenes/hook.tsx",
+      "src/demos/introducing-launchfa/src/scenes/outro.tsx",
+      "src/demos/introducing-launchfa/src/scenes/positioning.tsx",
+      "src/demos/introducing-launchfa/src/scenes/price.tsx",
+      "src/demos/introducing-launchfa/src/scenes/reveal.tsx",
+      "src/demos/introducing-launchfa/src/scenes/swap.tsx",
+      "src/demos/introducing-launchfa/src/scenes/week.tsx",
+      "src/demos/introducing-launchfa/src/stage.tsx",
+      "src/demos/introducing-launchfa/src/theme.ts",
+      "src/demos/introducing-launchfa/src/transitions.tsx",
+      "src/demos/introducing-launchfa/src/type.tsx"
+    ],
+    "remocnComponents": [],
+    "npmPackages": [
+      "@remotion/google-fonts",
+      "@remotion/transitions",
+      "react",
+      "remotion"
+    ],
+    "assets": [],
     "usesShaders": false
   },
   "introducing-nextjs": {
@@ -1983,6 +2084,45 @@
       "ln.jpg"
     ],
     "usesShaders": false
+  },
+  "sponsor-neon": {
+    "graph": [
+      "src/components/remocn/shader-smoke-ring.tsx",
+      "src/demos/sponsor-neon/aurora.tsx",
+      "src/demos/sponsor-neon/console.tsx",
+      "src/demos/sponsor-neon/dot-matrix.tsx",
+      "src/demos/sponsor-neon/index.tsx",
+      "src/demos/sponsor-neon/logo.tsx",
+      "src/demos/sponsor-neon/motion.ts",
+      "src/demos/sponsor-neon/spectrum.tsx",
+      "src/demos/sponsor-neon/theme.ts",
+      "src/demos/sponsor-neon/transitions.tsx",
+      "src/demos/sponsor-neon/type.tsx"
+    ],
+    "ownFiles": [
+      "src/demos/sponsor-neon/aurora.tsx",
+      "src/demos/sponsor-neon/console.tsx",
+      "src/demos/sponsor-neon/dot-matrix.tsx",
+      "src/demos/sponsor-neon/index.tsx",
+      "src/demos/sponsor-neon/logo.tsx",
+      "src/demos/sponsor-neon/motion.ts",
+      "src/demos/sponsor-neon/spectrum.tsx",
+      "src/demos/sponsor-neon/theme.ts",
+      "src/demos/sponsor-neon/transitions.tsx",
+      "src/demos/sponsor-neon/type.tsx"
+    ],
+    "remocnComponents": [
+      "shader-smoke-ring"
+    ],
+    "npmPackages": [
+      "@paper-design/shaders-react",
+      "@remotion/google-fonts",
+      "@remotion/transitions",
+      "react",
+      "remotion"
+    ],
+    "assets": [],
+    "usesShaders": true
   },
   "sponsor-orcdev": {
     "graph": [

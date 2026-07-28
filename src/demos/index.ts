@@ -127,10 +127,45 @@ import {
   RouterRebuildDemo,
   ROUTER_REBUILD_DURATION,
 } from "./router-rebuild";
+import { SponsorNeonDemo, SPONSOR_NEON_DURATION } from "./sponsor-neon";
+import {
+  IntroducingLaunchfaDemo,
+  INTRODUCING_LAUNCHFA_DURATION,
+} from "./introducing-launchfa";
+import {
+  IntroLaunchfastDemo,
+  INTRO_LAUNCHFAST_DURATION,
+} from "./Intro-launchfast";
 
 export * from "./types";
 
 export const demos: Demo[] = [
+  {
+    ...getCatalogEntry("intro-launchfast"),
+    component: IntroLaunchfastDemo,
+    durationInFrames: INTRO_LAUNCHFAST_DURATION,
+    // 1920x1080 — authored at full HD, not the 1280x720 house default
+    width: 1920,
+    height: 1080,
+    defaultProps: {},
+    // the filled socket board — the one frame that says what the product is
+    thumbnailFrame: 258,
+  },
+  {
+    ...getCatalogEntry("introducing-launchfa"),
+    component: IntroducingLaunchfaDemo,
+    durationInFrames: INTRODUCING_LAUNCHFA_DURATION,
+    // 1920x1080 — this one is authored at full HD, not the 1280x720 house default
+    width: 1920,
+    height: 1080,
+    defaultProps: {},
+  },
+  {
+    ...getCatalogEntry("sponsor-neon"),
+    component: SponsorNeonDemo,
+    durationInFrames: SPONSOR_NEON_DURATION,
+    defaultProps: {},
+  },
   {
     ...getCatalogEntry("introducing-remocn-studio"),
     component: IntroducingRemocnStudioDemo,

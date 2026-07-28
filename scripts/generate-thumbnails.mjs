@@ -5,7 +5,7 @@
 import { execFileSync } from "node:child_process";
 import { mkdirSync } from "node:fs";
 import { join, normalize } from "node:path";
-import { FRAMES } from "./frames.mjs";
+import { FRAMES, widthOf } from "./frames.mjs";
 
 const ROOT = normalize(join(import.meta.dirname, ".."));
 const only = process.argv.slice(2);
@@ -15,10 +15,12 @@ mkdirSync(join(ROOT, "public/thumbnails"), { recursive: true });
 for (const id of ids) {
   const frame = FRAMES[id];
   if (frame == null) { console.error(`unknown demo: ${id}`); continue; }
-  console.log(`rendering ${id} @ ${frame}`);
+  // 640px wide whatever the demo's native stage
+  const scale = 640 / widthOf(id);
+  console.log(`rendering ${id} @ ${frame} (scale ${scale})`);
   execFileSync("npx", [
     "remotion", "still", "src/remotion/index.ts", id,
-    `--frame=${frame}`, "--scale=0.5", "--gl=angle",
+    `--frame=${frame}`, `--scale=${scale}`, "--gl=angle",
     `public/thumbnails/${id}.png`, "--log=error",
   ], { cwd: ROOT, stdio: "inherit" });
 }

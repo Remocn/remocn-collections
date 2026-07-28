@@ -5,7 +5,7 @@
 import { execFileSync } from "node:child_process";
 import { mkdirSync } from "node:fs";
 import { join, normalize } from "node:path";
-import { FRAMES } from "./frames.mjs";
+import { FRAMES, widthOf } from "./frames.mjs";
 
 const ROOT = normalize(join(import.meta.dirname, ".."));
 const only = process.argv.slice(2);
@@ -20,7 +20,7 @@ for (const id of ids) {
   console.log(`rendering ${id} @ ${frame}`);
   execFileSync("npx", [
     "remotion", "still", "src/remotion/index.ts", id,
-    `--frame=${frame}`, "--scale=0.9375", "--gl=angle",
+    `--frame=${frame}`, `--scale=${1200 / widthOf(id)}`, "--gl=angle",
     out, "--log=error",
   ], { cwd: ROOT, stdio: "inherit" });
   // center-crop 1200x675 -> 1200x630
