@@ -34,6 +34,12 @@
     "remocnComponents": ["shader-mesh-gradient", "soft-blur-in"],
     "assets": []
   },
+  "ae-03-matrix-headline": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": ["glass-code-block", "spring-settle"],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

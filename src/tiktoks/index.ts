@@ -17,6 +17,10 @@ import {
   Rc02StripeGradientDemo,
   RC02_STRIPE_GRADIENT_DURATION,
 } from "./rc-02-stripe-gradient";
+import {
+  Ae03MatrixHeadlineDemo,
+  AE03_MATRIX_HEADLINE_DURATION,
+} from "./ae-03-matrix-headline";
 
 export * from "./types";
 
@@ -48,6 +52,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: RC02_STRIPE_GRADIENT_DURATION,
     defaultProps: {},
     thumbnailFrame: 160,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-03-matrix-headline"),
+    component: Ae03MatrixHeadlineDemo,
+    durationInFrames: AE03_MATRIX_HEADLINE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 95,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

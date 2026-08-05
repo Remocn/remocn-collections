@@ -33,6 +33,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Recreations, ep. 2: the fintech-landing mesh gradient, style-of — a slow pastel-to-electric field behind self-aware copy, a white wash, and the bare Remocn lockup on the same still-drifting field; the shader clock runs a full cosine cycle so the loop is literally seamless.",
   },
   {
+    id: "ae-03-matrix-headline",
+    title: "AE-03 — Matrix Headline",
+    description:
+      "This is not After Effects, ep. 3: the headline opens mid-decode — unreadable churn locking left-to-right into \"zero plugins, just React\", two RGB bursts, a glass code reveal, and the line scrambling back apart before the lockup settles in.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
