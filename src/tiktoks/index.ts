@@ -5,6 +5,10 @@ import {
   Ae01LiquidMetalDemo,
   AE01_LIQUID_METAL_DURATION,
 } from "./ae-01-liquid-metal";
+import {
+  Ae02TvPowerOffDemo,
+  AE02_TV_POWER_OFF_DURATION,
+} from "./ae-02-tv-power-off";
 
 export * from "./types";
 
@@ -15,6 +19,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE01_LIQUID_METAL_DURATION,
     defaultProps: {},
     thumbnailFrame: 40,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-02-tv-power-off"),
+    component: Ae02TvPowerOffDemo,
+    durationInFrames: AE02_TV_POWER_OFF_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 68,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

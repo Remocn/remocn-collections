@@ -15,6 +15,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 1: full-bleed liquid-metal chrome with the hook line condensing out of it, a hard cut to the 5-line React scene in a glass code block, a typed install command, and a warp-dissolve that floods the metal back for a perfect loop.",
   },
   {
+    id: "ae-02-tv-power-off",
+    title: "AE-02 — TV Power Off",
+    description:
+      "This is not After Effects, ep. 2: the hook line itself is the screen — a full-frame type poster that tv-power-off collapses to a line, a dot, black; glass code reveal, and the TV powers back on in reverse onto the Remocn lockup.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
