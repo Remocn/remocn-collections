@@ -28,6 +28,12 @@
     "remocnComponents": ["backdrop", "soft-blur-in"],
     "assets": []
   },
+  "rc-02-stripe-gradient": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": ["shader-mesh-gradient", "soft-blur-in"],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

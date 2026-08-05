@@ -13,6 +13,10 @@ import {
   Rc01AppleKeynoteDemo,
   RC01_APPLE_KEYNOTE_DURATION,
 } from "./rc-01-apple-keynote";
+import {
+  Rc02StripeGradientDemo,
+  RC02_STRIPE_GRADIENT_DURATION,
+} from "./rc-02-stripe-gradient";
 
 export * from "./types";
 
@@ -37,6 +41,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: RC01_APPLE_KEYNOTE_DURATION,
     defaultProps: {},
     thumbnailFrame: 40,
+  },
+  {
+    ...getTiktokCatalogEntry("rc-02-stripe-gradient"),
+    component: Rc02StripeGradientDemo,
+    durationInFrames: RC02_STRIPE_GRADIENT_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 160,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

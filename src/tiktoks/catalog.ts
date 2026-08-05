@@ -27,6 +27,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Recreations, ep. 1: the tech-keynote title sequence, style-of — enormous white phrases resolving from blur on pure black, one at a time on the same optical center, closing on the Remocn lockup with the two component names in mono.",
   },
   {
+    id: "rc-02-stripe-gradient",
+    title: "RC-02 — Stripe Gradient",
+    description:
+      "Recreations, ep. 2: the fintech-landing mesh gradient, style-of — a slow pastel-to-electric field behind self-aware copy, a white wash, and the bare Remocn lockup on the same still-drifting field; the shader clock runs a full cosine cycle so the loop is literally seamless.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
