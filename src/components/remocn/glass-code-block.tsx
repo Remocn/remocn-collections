@@ -309,7 +309,16 @@ function CodeLine({
         gap: 0,
       }}
     >
-      <span style={{ width: 28, color: "#3f3f46", userSelect: "none" }}>
+      {/* 1.75em ≡ the old 28px at the default fontSize 16 — scales the
+          number→code gap instead of letting big code eat the gutter. */}
+      <span
+        style={{
+          width: fontSize * 1.75,
+          flexShrink: 0,
+          color: "#3f3f46",
+          userSelect: "none",
+        }}
+      >
         {String(index + 1).padStart(2, " ")}
       </span>
       <span>
@@ -361,7 +370,16 @@ function TypedCodeLine({
         alignItems: "center",
       }}
     >
-      <span style={{ width: 28, color: "#3f3f46", userSelect: "none" }}>
+      {/* 1.75em ≡ the old 28px at the default fontSize 16 — scales the
+          number→code gap instead of letting big code eat the gutter. */}
+      <span
+        style={{
+          width: fontSize * 1.75,
+          flexShrink: 0,
+          color: "#3f3f46",
+          userSelect: "none",
+        }}
+      >
         {String(index + 1).padStart(2, " ")}
       </span>
       <span>

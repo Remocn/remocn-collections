@@ -1,0 +1,20 @@
+{
+  "ae-01-liquid-metal": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "shader-liquid-metal",
+      "soft-blur-in",
+      "glass-code-block",
+      "typewriter",
+      "ember-burn"
+    ],
+    "assets": []
+  },
+  "hello-tiktok": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [],
+    "assets": []
+  }
+}

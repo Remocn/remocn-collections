@@ -1,0 +1,29 @@
+// Component-free tiktok metadata. The /tiktok list page (and anything that
+// only needs titles) imports this instead of ./index to keep compositions out
+// of its bundle. ./index re-attaches the composition components.
+export type TiktokCatalogEntry = {
+  id: string;
+  title: string;
+  description: string;
+};
+
+export const tiktokCatalog: TiktokCatalogEntry[] = [
+  {
+    id: "ae-01-liquid-metal",
+    title: "AE-01 — Liquid Metal",
+    description:
+      "This is not After Effects, ep. 1: full-bleed liquid-metal chrome with the hook line condensing out of it, a hard cut to the 5-line React scene in a glass code block, a typed install command, and a warp-dissolve that floods the metal back for a perfect loop.",
+  },
+  {
+    id: "hello-tiktok",
+    title: "Hello TikTok — the vertical stage",
+    description:
+      "A starter composition for the TikTok module: the 1080x1920 stage, the house obsidian, and a title that enters on the x-axis. Copy this folder to start a new vertical video.",
+  },
+];
+
+export const getTiktokCatalogEntry = (id: string): TiktokCatalogEntry => {
+  const entry = tiktokCatalog.find((d) => d.id === id);
+  if (!entry) throw new Error(`unknown tiktok id: ${id}`);
+  return entry;
+};

@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import { demos, DEFAULT_VIDEO } from "@/demos";
+import { tiktoks, TIKTOK_VIDEO } from "@/tiktoks";
 import {
   TransitionLabDemo,
   TRANSITION_LAB_DURATION,
@@ -62,7 +63,23 @@ export const RemotionRoot: React.FC = () => {
           width={demo.width ?? DEFAULT_VIDEO.width}
           height={demo.height ?? DEFAULT_VIDEO.height}
           schema={demo.schema as never}
-          defaultProps={(demo.defaultProps ?? {}) as Record<string, unknown>}
+          defaultProps={(demo.defaultProps ?? {}) as never}
+        />
+      ))}
+
+      {/* TikTok verticals — 1080x1920, served on /tiktok. Same registration
+          shape as demos; ids share the composition namespace. */}
+      {tiktoks.map((tiktok) => (
+        <Composition
+          key={tiktok.id}
+          id={tiktok.id}
+          component={tiktok.component as React.FC}
+          durationInFrames={tiktok.durationInFrames}
+          fps={tiktok.fps ?? TIKTOK_VIDEO.fps}
+          width={tiktok.width ?? TIKTOK_VIDEO.width}
+          height={tiktok.height ?? TIKTOK_VIDEO.height}
+          schema={tiktok.schema as never}
+          defaultProps={(tiktok.defaultProps ?? {}) as never}
         />
       ))}
 
