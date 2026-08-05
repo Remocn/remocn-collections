@@ -9,6 +9,10 @@ import {
   Ae02TvPowerOffDemo,
   AE02_TV_POWER_OFF_DURATION,
 } from "./ae-02-tv-power-off";
+import {
+  Rc01AppleKeynoteDemo,
+  RC01_APPLE_KEYNOTE_DURATION,
+} from "./rc-01-apple-keynote";
 
 export * from "./types";
 
@@ -26,6 +30,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE02_TV_POWER_OFF_DURATION,
     defaultProps: {},
     thumbnailFrame: 68,
+  },
+  {
+    ...getTiktokCatalogEntry("rc-01-apple-keynote"),
+    component: Rc01AppleKeynoteDemo,
+    durationInFrames: RC01_APPLE_KEYNOTE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 40,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

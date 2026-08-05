@@ -22,6 +22,12 @@
     ],
     "assets": []
   },
+  "rc-01-apple-keynote": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": ["backdrop", "soft-blur-in"],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

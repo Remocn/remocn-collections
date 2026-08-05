@@ -21,6 +21,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 2: the hook line itself is the screen — a full-frame type poster that tv-power-off collapses to a line, a dot, black; glass code reveal, and the TV powers back on in reverse onto the Remocn lockup.",
   },
   {
+    id: "rc-01-apple-keynote",
+    title: "RC-01 — Apple Keynote",
+    description:
+      "Recreations, ep. 1: the tech-keynote title sequence, style-of — enormous white phrases resolving from blur on pure black, one at a time on the same optical center, closing on the Remocn lockup with the two component names in mono.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
