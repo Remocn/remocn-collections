@@ -39,6 +39,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 3: the headline opens mid-decode — unreadable churn locking left-to-right into \"zero plugins, just React\", two RGB bursts, a glass code reveal, and the line scrambling back apart before the lockup settles in.",
   },
   {
+    id: "ae-04-smoke-transition",
+    title: "AE-04 — Smoke Transition",
+    description:
+      "This is not After Effects, ep. 4: a static indigo hero gets eaten by smoke and clears onto a completely different orange world — then the glass reveal shows the whole thing is one presentation prop, and the smoke rolls again onto the lockup.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

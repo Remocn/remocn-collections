@@ -21,6 +21,10 @@ import {
   Ae03MatrixHeadlineDemo,
   AE03_MATRIX_HEADLINE_DURATION,
 } from "./ae-03-matrix-headline";
+import {
+  Ae04SmokeTransitionDemo,
+  AE04_SMOKE_TRANSITION_DURATION,
+} from "./ae-04-smoke-transition";
 
 export * from "./types";
 
@@ -59,6 +63,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE03_MATRIX_HEADLINE_DURATION,
     defaultProps: {},
     thumbnailFrame: 95,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-04-smoke-transition"),
+    component: Ae04SmokeTransitionDemo,
+    durationInFrames: AE04_SMOKE_TRANSITION_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 60,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

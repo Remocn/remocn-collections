@@ -40,6 +40,18 @@
     "remocnComponents": ["glass-code-block", "spring-settle"],
     "assets": []
   },
+  "ae-04-smoke-transition": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "smoke-dissolve",
+      "per-character-rise",
+      "glass-code-block",
+      "typewriter",
+      "spring-settle"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],
