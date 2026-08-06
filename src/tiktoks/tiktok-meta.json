@@ -99,6 +99,17 @@
     "remocnComponents": [],
     "assets": []
   },
+  "eng-01-rate-transition": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "ripple-zoom",
+      "shader-liquid-metal",
+      "soft-blur-in",
+      "micro-scale-fade"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

@@ -1,0 +1,5 @@
+Build episode 1 of the "Engagement bait" TikTok series (1080x1920 @ 30fps, 8s, sound-off safe, near-invisible loop).
+
+Restraint is the whole video: one transition, three times, nothing else on screen. "Rate this transition 1–10" resolves slowly (`soft-blur-in`, no bounce) over a breathing amber `shader-liquid-metal` field and clears before the first hit. Then `ripple-zoom` fires three times with IDENTICAL timing (26 frames, same silver ripple colors every hit — do not vary strength; study-ability is the point): amber → deep blue → near-white chrome → back to amber. The shader speed stays low so the metal never competes with the ripple, whose origin stays dead center. "again" (`micro-scale-fade`, barely-there) sits bottom-third after hit 2, "1–10?" after hit 3 — the vote prompt never covers the ripple origin. The bare Remocn lockup settles center over the returning amber and holds to the wrap.
+
+The loop: the closing amber runs its shader clock backward-adjacent to zero (the AE-01 seam), so the wrap lands on the exact frame-0 state at the exact frame-0 speed — the restart reads as a fourth ripple with the question reappearing.

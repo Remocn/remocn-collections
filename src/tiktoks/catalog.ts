@@ -69,6 +69,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Recreations, ep. 4: the green code rain, style-of — dense falling glyph columns with burning leading edges; lines lock out of the churn (\"wake up\"), the field dims under the gag decode — it's just useCurrentFrame() — and the rain never stops, so the loop is invisible.",
   },
   {
+    id: "eng-01-rate-transition",
+    title: "ENG-01 — Rate this transition 1–10",
+    description:
+      "Engagement bait, ep. 1: one ripple-zoom, three times, nothing else — amber, deep-blue and chrome liquid metal traded with identical hits so the viewer can study the cut; the third ripple lands back on the frame-0 amber and the restart reads as a fourth hit.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

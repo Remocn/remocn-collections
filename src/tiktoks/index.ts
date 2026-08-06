@@ -41,6 +41,10 @@ import {
   Rc04TheMatrixDemo,
   RC04_THE_MATRIX_DURATION,
 } from "./rc-04-the-matrix";
+import {
+  Eng01RateTransitionDemo,
+  ENG01_RATE_TRANSITION_DURATION,
+} from "./eng-01-rate-transition";
 
 export * from "./types";
 
@@ -114,6 +118,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: RC04_THE_MATRIX_DURATION,
     defaultProps: {},
     thumbnailFrame: 100,
+  },
+  {
+    ...getTiktokCatalogEntry("eng-01-rate-transition"),
+    component: Eng01RateTransitionDemo,
+    durationInFrames: ENG01_RATE_TRANSITION_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 30,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
