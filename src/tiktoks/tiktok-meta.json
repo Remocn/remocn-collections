@@ -93,6 +93,12 @@
     ],
     "assets": []
   },
+  "rc-04-the-matrix": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

@@ -37,6 +37,10 @@ import {
   Ae05HandwriteDemo,
   AE05_HANDWRITE_DURATION,
 } from "./ae-05-handwrite";
+import {
+  Rc04TheMatrixDemo,
+  RC04_THE_MATRIX_DURATION,
+} from "./rc-04-the-matrix";
 
 export * from "./types";
 
@@ -103,6 +107,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE05_HANDWRITE_DURATION,
     defaultProps: {},
     thumbnailFrame: 92,
+  },
+  {
+    ...getTiktokCatalogEntry("rc-04-the-matrix"),
+    component: Rc04TheMatrixDemo,
+    durationInFrames: RC04_THE_MATRIX_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 100,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

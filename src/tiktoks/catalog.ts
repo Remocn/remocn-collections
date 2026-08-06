@@ -63,6 +63,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 5: a hand already mid-stroke writes \"Remotion\" on a breathing paper sheet, an ink underline sweeps under it, hard cut to the real Handwrite API, and a page turn onto a fresh sheet signed with the lockup in ink.",
   },
   {
+    id: "rc-04-the-matrix",
+    title: "RC-04 — The Matrix",
+    description:
+      "Recreations, ep. 4: the green code rain, style-of — dense falling glyph columns with burning leading edges; lines lock out of the churn (\"wake up\"), the field dims under the gag decode — it's just useCurrentFrame() — and the rain never stops, so the loop is invisible.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
