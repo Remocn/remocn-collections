@@ -93,6 +93,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Recreations, ep. 5: a crisp modern gradient hero plays clean for a second and a half — then the tape slams on: chroma bleed, uneven tracking, scan lines, a blinking off-beat REC and a camcorder timestamp; curved CRT glass pushes in on top, and the tape tears itself apart in a glitch cut onto the lockup while the noise crescendos to its peak on the last frame, so the loop reads as the tape rewinding.",
   },
   {
+    id: "tut-03-three-text-animations",
+    title: "TUT-03 — 3 text animations",
+    description:
+      "Micro-tutorials, ep. 3: one headline in the same weight, size and position throughout — held dead still as a baseline, then animated three ways (blur resolve, per-letter rise, whole-line slide) with identical neutral joins and a fixed label pill, so the only variable is the motion; recap of which mood each buys, then the lockup.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

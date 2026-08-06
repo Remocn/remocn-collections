@@ -138,6 +138,12 @@
     "remocnComponents": ["vhs-filter", "crt-screen"],
     "assets": []
   },
+  "tut-03-three-text-animations": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": ["shader-warp", "soft-blur-in", "per-character-rise"],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

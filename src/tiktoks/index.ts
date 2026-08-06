@@ -54,6 +54,10 @@ import {
   ENG02_AE_PREMIERE_OR_CODE_DURATION,
 } from "./eng-02-ae-premiere-or-code";
 import { Rc05Vhs1994Demo, RC05_1994_VHS_DURATION } from "./rc-05-1994-vhs";
+import {
+  Tut03ThreeTextAnimationsDemo,
+  TUT03_THREE_TEXT_ANIMATIONS_DURATION,
+} from "./tut-03-three-text-animations";
 
 export * from "./types";
 
@@ -155,6 +159,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: RC05_1994_VHS_DURATION,
     defaultProps: {},
     thumbnailFrame: 120,
+  },
+  {
+    ...getTiktokCatalogEntry("tut-03-three-text-animations"),
+    component: Tut03ThreeTextAnimationsDemo,
+    durationInFrames: TUT03_THREE_TEXT_ANIMATIONS_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 150,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
