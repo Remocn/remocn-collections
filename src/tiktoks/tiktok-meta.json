@@ -144,6 +144,18 @@
     "remocnComponents": ["shader-warp", "soft-blur-in", "per-character-rise"],
     "assets": []
   },
+  "ae-07-whip-pan-promo": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "whip-pan",
+      "number-wheel",
+      "switch",
+      "glass-code-block",
+      "typewriter"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

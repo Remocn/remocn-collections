@@ -99,6 +99,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Micro-tutorials, ep. 3: one headline in the same weight, size and position throughout — held dead still as a baseline, then animated three ways (blur resolve, per-letter rise, whole-line slide) with identical neutral joins and a fixed label pill, so the only variable is the motion; recap of which mood each buys, then the lockup.",
   },
   {
+    id: "ae-07-whip-pan-promo",
+    title: "AE-07 — Whip Pan Promo",
+    description:
+      "This is not After Effects, ep. 7: three fake product screens on one neutral ground — a dashboard landing mid-whip, a number counting, a toggle flipping — joined by whip-pans that alternate direction, then a hard cut to the transition's own source and a last whip onto the lockup, so the restart reads as a four-station circuit rather than a loop point.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

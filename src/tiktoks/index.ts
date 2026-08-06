@@ -58,6 +58,10 @@ import {
   Tut03ThreeTextAnimationsDemo,
   TUT03_THREE_TEXT_ANIMATIONS_DURATION,
 } from "./tut-03-three-text-animations";
+import {
+  Ae07WhipPanPromoDemo,
+  AE07_WHIP_PAN_PROMO_DURATION,
+} from "./ae-07-whip-pan-promo";
 
 export * from "./types";
 
@@ -166,6 +170,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: TUT03_THREE_TEXT_ANIMATIONS_DURATION,
     defaultProps: {},
     thumbnailFrame: 150,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-07-whip-pan-promo"),
+    component: Ae07WhipPanPromoDemo,
+    durationInFrames: AE07_WHIP_PAN_PROMO_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 40,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
