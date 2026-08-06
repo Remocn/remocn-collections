@@ -75,6 +75,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Engagement bait, ep. 1: one ripple-zoom, three times, nothing else — amber, deep-blue and chrome liquid metal traded with identical hits so the viewer can study the cut; the third ripple lands back on the frame-0 amber and the restart reads as a fourth hit.",
   },
   {
+    id: "ae-06-metaballs",
+    title: "AE-06 — Metaballs",
+    description:
+      "This is not After Effects, ep. 6: four gooey blobs in two saturated colors merging and tearing apart full-bleed, the hook line sitting low and small while the visual carries four seconds alone — hard cut to the 5-line React scene in a glass code block, a typed install command, and a particle-dissolve that scatters the reveal into shimmering dust and re-forms the field under the lockup for a perfect loop.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

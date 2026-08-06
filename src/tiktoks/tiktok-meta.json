@@ -110,6 +110,18 @@
     ],
     "assets": []
   },
+  "ae-06-metaballs": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "shader-metaballs",
+      "soft-blur-in",
+      "glass-code-block",
+      "typewriter",
+      "particle-dissolve"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

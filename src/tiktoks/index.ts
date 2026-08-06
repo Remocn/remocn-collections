@@ -45,6 +45,10 @@ import {
   Eng01RateTransitionDemo,
   ENG01_RATE_TRANSITION_DURATION,
 } from "./eng-01-rate-transition";
+import {
+  Ae06MetaballsDemo,
+  AE06_METABALLS_DURATION,
+} from "./ae-06-metaballs";
 
 export * from "./types";
 
@@ -125,6 +129,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: ENG01_RATE_TRANSITION_DURATION,
     defaultProps: {},
     thumbnailFrame: 30,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-06-metaballs"),
+    component: Ae06MetaballsDemo,
+    durationInFrames: AE06_METABALLS_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 40,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
