@@ -132,6 +132,12 @@
     ],
     "assets": []
   },
+  "rc-05-1994-vhs": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": ["vhs-filter", "crt-screen"],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

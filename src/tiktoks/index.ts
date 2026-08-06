@@ -53,6 +53,7 @@ import {
   Eng02AePremiereOrCodeDemo,
   ENG02_AE_PREMIERE_OR_CODE_DURATION,
 } from "./eng-02-ae-premiere-or-code";
+import { Rc05Vhs1994Demo, RC05_1994_VHS_DURATION } from "./rc-05-1994-vhs";
 
 export * from "./types";
 
@@ -147,6 +148,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: ENG02_AE_PREMIERE_OR_CODE_DURATION,
     defaultProps: {},
     thumbnailFrame: 200,
+  },
+  {
+    ...getTiktokCatalogEntry("rc-05-1994-vhs"),
+    component: Rc05Vhs1994Demo,
+    durationInFrames: RC05_1994_VHS_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 120,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

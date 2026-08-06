@@ -87,6 +87,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Engagement bait, ep. 2: a faceted gem full of slow jewel-tone smoke that reads as a paid template, \"How was this made?\" built letter-by-letter over it, three lettered option cards sliding in one per beat — the stack falls away in reverse, a hard cut slams a huge \"NO\" on black, and a focus-pull lands back on the opening bloom for a perfect loop.",
   },
   {
+    id: "rc-05-1994-vhs",
+    title: "RC-05 — 1994 VHS",
+    description:
+      "Recreations, ep. 5: a crisp modern gradient hero plays clean for a second and a half — then the tape slams on: chroma bleed, uneven tracking, scan lines, a blinking off-beat REC and a camcorder timestamp; curved CRT glass pushes in on top, and the tape tears itself apart in a glitch cut onto the lockup while the noise crescendos to its peak on the last frame, so the loop reads as the tape rewinding.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
