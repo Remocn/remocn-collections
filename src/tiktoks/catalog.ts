@@ -81,6 +81,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 6: four gooey blobs in two saturated colors merging and tearing apart full-bleed, the hook line sitting low and small while the visual carries four seconds alone — hard cut to the 5-line React scene in a glass code block, a typed install command, and a particle-dissolve that scatters the reveal into shimmering dust and re-forms the field under the lockup for a perfect loop.",
   },
   {
+    id: "eng-02-ae-premiere-or-code",
+    title: "ENG-02 — AE, Premiere, or code?",
+    description:
+      "Engagement bait, ep. 2: a faceted gem full of slow jewel-tone smoke that reads as a paid template, \"How was this made?\" built letter-by-letter over it, three lettered option cards sliding in one per beat — the stack falls away in reverse, a hard cut slams a huge \"NO\" on black, and a focus-pull lands back on the opening bloom for a perfect loop.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

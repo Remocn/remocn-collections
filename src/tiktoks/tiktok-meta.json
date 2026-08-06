@@ -122,6 +122,16 @@
     ],
     "assets": []
   },
+  "eng-02-ae-premiere-or-code": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "shader-gem-smoke",
+      "bottom-up-letters",
+      "focus-pull"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

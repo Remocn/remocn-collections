@@ -49,6 +49,10 @@ import {
   Ae06MetaballsDemo,
   AE06_METABALLS_DURATION,
 } from "./ae-06-metaballs";
+import {
+  Eng02AePremiereOrCodeDemo,
+  ENG02_AE_PREMIERE_OR_CODE_DURATION,
+} from "./eng-02-ae-premiere-or-code";
 
 export * from "./types";
 
@@ -136,6 +140,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE06_METABALLS_DURATION,
     defaultProps: {},
     thumbnailFrame: 40,
+  },
+  {
+    ...getTiktokCatalogEntry("eng-02-ae-premiere-or-code"),
+    component: Eng02AePremiereOrCodeDemo,
+    durationInFrames: ENG02_AE_PREMIERE_OR_CODE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 200,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
