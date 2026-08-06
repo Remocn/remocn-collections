@@ -51,6 +51,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Recreations, ep. 3: the phone-unlock home screen, style-of — a 4×6 grid of neutral tiles arriving in a diagonal spring wave over a warm mesh wallpaper, line icons drawing in after each tile settles, and the lockup on the same ground.",
   },
   {
+    id: "tut-01-five-transitions",
+    title: "TUT-01 — 5 expensive transitions",
+    description:
+      "Micro-tutorials, ep. 1: five live transition demos — zoom-blur, focus-pull, push-through, smoke-dissolve, whip-pan — over one constant grain backdrop with the same two cards every time, so the only variable is the cut; recap, CTA, lockup.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

@@ -66,6 +66,20 @@
     ],
     "assets": []
   },
+  "tut-01-five-transitions": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "zoom-blur",
+      "focus-pull",
+      "push-through",
+      "smoke-dissolve",
+      "whip-pan",
+      "shader-grain-gradient",
+      "per-character-rise"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

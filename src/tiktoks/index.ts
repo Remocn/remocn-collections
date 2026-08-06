@@ -29,6 +29,10 @@ import {
   Rc03IosUnlockDemo,
   RC03_IOS_UNLOCK_DURATION,
 } from "./rc-03-ios-unlock";
+import {
+  Tut01FiveTransitionsDemo,
+  TUT01_FIVE_TRANSITIONS_DURATION,
+} from "./tut-01-five-transitions";
 
 export * from "./types";
 
@@ -81,6 +85,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: RC03_IOS_UNLOCK_DURATION,
     defaultProps: {},
     thumbnailFrame: 150,
+  },
+  {
+    ...getTiktokCatalogEntry("tut-01-five-transitions"),
+    component: Tut01FiveTransitionsDemo,
+    durationInFrames: TUT01_FIVE_TRANSITIONS_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 30,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
