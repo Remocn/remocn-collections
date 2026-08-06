@@ -45,6 +45,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 4: a static indigo hero gets eaten by smoke and clears onto a completely different orange world — then the glass reveal shows the whole thing is one presentation prop, and the smoke rolls again onto the lockup.",
   },
   {
+    id: "rc-03-ios-unlock",
+    title: "RC-03 — iOS Unlock",
+    description:
+      "Recreations, ep. 3: the phone-unlock home screen, style-of — a 4×6 grid of neutral tiles arriving in a diagonal spring wave over a warm mesh wallpaper, line icons drawing in after each tile settles, and the lockup on the same ground.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

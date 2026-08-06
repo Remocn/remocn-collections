@@ -25,6 +25,10 @@ import {
   Ae04SmokeTransitionDemo,
   AE04_SMOKE_TRANSITION_DURATION,
 } from "./ae-04-smoke-transition";
+import {
+  Rc03IosUnlockDemo,
+  RC03_IOS_UNLOCK_DURATION,
+} from "./rc-03-ios-unlock";
 
 export * from "./types";
 
@@ -70,6 +74,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE04_SMOKE_TRANSITION_DURATION,
     defaultProps: {},
     thumbnailFrame: 60,
+  },
+  {
+    ...getTiktokCatalogEntry("rc-03-ios-unlock"),
+    component: Rc03IosUnlockDemo,
+    durationInFrames: RC03_IOS_UNLOCK_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 150,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

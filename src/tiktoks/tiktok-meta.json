@@ -52,6 +52,20 @@
     ],
     "assets": []
   },
+  "rc-03-ios-unlock": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "shader-mesh-gradient",
+      "icon-star",
+      "icon-bell",
+      "icon-heart",
+      "icon-check-circle",
+      "icon-send",
+      "icon-timer"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],
