@@ -80,6 +80,19 @@
     ],
     "assets": []
   },
+  "ae-05-handwrite": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "handwrite",
+      "ink-underline",
+      "paper-wobble",
+      "page-turn",
+      "glass-code-block",
+      "typewriter"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

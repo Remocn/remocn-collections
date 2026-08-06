@@ -33,6 +33,10 @@ import {
   Tut01FiveTransitionsDemo,
   TUT01_FIVE_TRANSITIONS_DURATION,
 } from "./tut-01-five-transitions";
+import {
+  Ae05HandwriteDemo,
+  AE05_HANDWRITE_DURATION,
+} from "./ae-05-handwrite";
 
 export * from "./types";
 
@@ -92,6 +96,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: TUT01_FIVE_TRANSITIONS_DURATION,
     defaultProps: {},
     thumbnailFrame: 30,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-05-handwrite"),
+    component: Ae05HandwriteDemo,
+    durationInFrames: AE05_HANDWRITE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 92,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

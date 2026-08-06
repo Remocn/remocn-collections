@@ -57,6 +57,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Micro-tutorials, ep. 1: five live transition demos — zoom-blur, focus-pull, push-through, smoke-dissolve, whip-pan — over one constant grain backdrop with the same two cards every time, so the only variable is the cut; recap, CTA, lockup.",
   },
   {
+    id: "ae-05-handwrite",
+    title: "AE-05 — Handwrite",
+    description:
+      "This is not After Effects, ep. 5: a hand already mid-stroke writes \"Remotion\" on a breathing paper sheet, an ink underline sweeps under it, hard cut to the real Handwrite API, and a page turn onto a fresh sheet signed with the lockup in ink.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
