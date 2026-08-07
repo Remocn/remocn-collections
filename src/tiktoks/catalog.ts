@@ -117,6 +117,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Engagement bait, ep. 3: the same wordmark in the same place for the same 84 frames, three times — RGB channel split, continuous corrupted signal, hard frame-level cuts — with pinned A/B/C corner labels and identical joins so the only variable is the effect; the vote card signs off inside a white blowout that hides the loop.",
   },
   {
+    id: "tut-04-fake-a-live-demo",
+    title: "TUT-04 — Fake a live demo",
+    description:
+      "Micro-tutorials, ep. 4: one unbroken take of a rendered signup flow — cursor decelerating into each field, characters filling, spinner resolving into a success toast — with three step labels riding clear of every click; then the argument over the finished screen and a loop that lands back on the opening frame.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

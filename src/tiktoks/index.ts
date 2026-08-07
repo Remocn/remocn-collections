@@ -70,6 +70,10 @@ import {
   Eng03WhichGlitchDemo,
   ENG03_WHICH_GLITCH_DURATION,
 } from "./eng-03-which-glitch";
+import {
+  Tut04FakeALiveDemoDemo,
+  TUT04_FAKE_A_LIVE_DEMO_DURATION,
+} from "./tut-04-fake-a-live-demo";
 
 export * from "./types";
 
@@ -199,6 +203,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: ENG03_WHICH_GLITCH_DURATION,
     defaultProps: {},
     thumbnailFrame: 45,
+  },
+  {
+    ...getTiktokCatalogEntry("tut-04-fake-a-live-demo"),
+    component: Tut04FakeALiveDemoDemo,
+    durationInFrames: TUT04_FAKE_A_LIVE_DEMO_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 120,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

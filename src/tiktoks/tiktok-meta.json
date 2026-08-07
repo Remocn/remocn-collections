@@ -172,6 +172,12 @@
     ],
     "assets": []
   },
+  "tut-04-fake-a-live-demo": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": ["signup-flow"],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],
