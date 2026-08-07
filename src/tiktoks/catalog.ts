@@ -111,6 +111,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Recreations, ep. 6: the phone-camera-ad end card, style-of — one thin white line at a time on an empty charcoal field, letters drifting together into their tracking on a long-tailed spring, a dim credit far below, and a beat of genuinely empty frame between lines; the whole ad is one component and one prop.",
   },
   {
+    id: "eng-03-which-glitch",
+    title: "ENG-03 — Which glitch hits harder",
+    description:
+      "Engagement bait, ep. 3: the same wordmark in the same place for the same 84 frames, three times — RGB channel split, continuous corrupted signal, hard frame-level cuts — with pinned A/B/C corner labels and identical joins so the only variable is the effect; the vote card signs off inside a white blowout that hides the loop.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

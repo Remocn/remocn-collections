@@ -162,6 +162,16 @@
     "remocnComponents": ["tracking-in", "soft-blur-in"],
     "assets": []
   },
+  "eng-03-which-glitch": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "rgb-glitch-text",
+      "sustained-glitch",
+      "glitch-cut"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

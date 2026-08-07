@@ -66,6 +66,10 @@ import {
   Rc06ShotOnIphoneDemo,
   RC06_SHOT_ON_IPHONE_DURATION,
 } from "./rc-06-shot-on-iphone";
+import {
+  Eng03WhichGlitchDemo,
+  ENG03_WHICH_GLITCH_DURATION,
+} from "./eng-03-which-glitch";
 
 export * from "./types";
 
@@ -188,6 +192,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: RC06_SHOT_ON_IPHONE_DURATION,
     defaultProps: {},
     thumbnailFrame: 132,
+  },
+  {
+    ...getTiktokCatalogEntry("eng-03-which-glitch"),
+    component: Eng03WhichGlitchDemo,
+    durationInFrames: ENG03_WHICH_GLITCH_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 45,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
