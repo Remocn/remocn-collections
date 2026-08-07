@@ -105,6 +105,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 7: three fake product screens on one neutral ground — a dashboard landing mid-whip, a number counting, a toggle flipping — joined by whip-pans that alternate direction, then a hard cut to the transition's own source and a last whip onto the lockup, so the restart reads as a four-station circuit rather than a loop point.",
   },
   {
+    id: "rc-06-shot-on-iphone",
+    title: "RC-06 — Shot on iPhone",
+    description:
+      "Recreations, ep. 6: the phone-camera-ad end card, style-of — one thin white line at a time on an empty charcoal field, letters drifting together into their tracking on a long-tailed spring, a dim credit far below, and a beat of genuinely empty frame between lines; the whole ad is one component and one prop.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

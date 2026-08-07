@@ -156,6 +156,12 @@
     ],
     "assets": []
   },
+  "rc-06-shot-on-iphone": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": ["tracking-in", "soft-blur-in"],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

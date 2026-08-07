@@ -62,6 +62,10 @@ import {
   Ae07WhipPanPromoDemo,
   AE07_WHIP_PAN_PROMO_DURATION,
 } from "./ae-07-whip-pan-promo";
+import {
+  Rc06ShotOnIphoneDemo,
+  RC06_SHOT_ON_IPHONE_DURATION,
+} from "./rc-06-shot-on-iphone";
 
 export * from "./types";
 
@@ -177,6 +181,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE07_WHIP_PAN_PROMO_DURATION,
     defaultProps: {},
     thumbnailFrame: 40,
+  },
+  {
+    ...getTiktokCatalogEntry("rc-06-shot-on-iphone"),
+    component: Rc06ShotOnIphoneDemo,
+    durationInFrames: RC06_SHOT_ON_IPHONE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 132,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
