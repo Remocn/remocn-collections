@@ -135,6 +135,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Recreations, ep. 7: the assistant thread, style-of — a question typing itself into the composer, the bubble popping into the thread, three dots holding long enough to build the expectation, and an answer streaming word by word on an irregular cadence that starts fast and settles; the answer explains itself and the reveal just confirms it.",
   },
   {
+    id: "eng-04-pick-background",
+    title: "ENG-04 — Pick my next background",
+    description:
+      "Engagement bait, ep. 4: four shaders auditioning at once in a 2x2 grid — voronoi, god rays, dithering, metaballs — and a solo that is not a cut but the option's own window opening to the full frame, so the other three are provably still running when the grid returns; then the vote, the promise, and the lockup on the point where all four fields meet.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

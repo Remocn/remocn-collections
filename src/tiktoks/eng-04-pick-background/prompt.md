@@ -1,0 +1,9 @@
+Build episode 4 of the "Engagement bait" TikTok series (1080x1920 @ 30fps, 12s, sound-off safe): four shaders auditioning at once, and the viewer picks the one that becomes the next video's background.
+
+A full-bleed 2x2 grid, alive from frame 0 — `shader-voronoi` (A, cellular and technical), `shader-god-rays` (B, warm and cinematic), `shader-dithering` (C, black-and-white and retro), `shader-metaballs` (D, fluid and hypnotic) — with "You pick / my next background" over the point where the four meet. Then the tour: each option takes the full frame for a beat and snaps back, on identical numbers, so nobody can argue one got a longer look.
+
+The solo is not a cut. Every field is painted at 1080x1920 in composition coordinates and the quadrant is a window onto it, so a tile is a crop rather than a thumbnail — no scaling, no resampling, every option at delivery resolution the whole time. A solo opens that window to the full frame while the field slides from tile-centre to frame-centre underneath, which gives the move its parallax; the other three never unmount, so when the grid comes back they are visibly further along. The A/B/C/D label lives inside the window and rides it, tile centre to frame centre and back.
+
+The house transition components stay out of it on purpose: `zoom-blur` puts opacity and a CSS blur on a full-frame wrapper, which drops a WebGL canvas out of the composite under headless ANGLE, and a TransitionSeries solo would unmount the grid — the exact opposite of the brief's "keep all four running".
+
+Closing: the labels swell, the vote prompt lands in the dead centre where the four quadrants meet (`per-word-crossfade` from nothing), then crossfades into "Winner is in the next video" over the still-running fields. The letters fade out, the Remocn lockup lands on the meeting point, and the fields carry the last frame — the same four worlds the first frame opens on.

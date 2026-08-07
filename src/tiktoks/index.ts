@@ -79,6 +79,10 @@ import {
   Rc07ChatStreamDemo,
   RC07_CHAT_STREAM_DURATION,
 } from "./rc-07-chat-stream";
+import {
+  Eng04PickBackgroundDemo,
+  ENG04_PICK_BACKGROUND_DURATION,
+} from "./eng-04-pick-background";
 
 export * from "./types";
 
@@ -229,6 +233,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: RC07_CHAT_STREAM_DURATION,
     defaultProps: {},
     thumbnailFrame: 210,
+  },
+  {
+    ...getTiktokCatalogEntry("eng-04-pick-background"),
+    component: Eng04PickBackgroundDemo,
+    durationInFrames: ENG04_PICK_BACKGROUND_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 40,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

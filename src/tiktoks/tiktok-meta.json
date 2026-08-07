@@ -195,6 +195,19 @@
     "remocnComponents": ["typing-indicator", "message-bubble", "caret"],
     "assets": []
   },
+  "eng-04-pick-background": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "shader-voronoi",
+      "shader-god-rays",
+      "shader-dithering",
+      "shader-metaballs",
+      "micro-scale-fade",
+      "per-word-crossfade"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],
