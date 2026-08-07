@@ -75,6 +75,10 @@ import {
   TUT04_FAKE_A_LIVE_DEMO_DURATION,
 } from "./tut-04-fake-a-live-demo";
 import { Ae08HologramDemo, AE08_HOLOGRAM_DURATION } from "./ae-08-hologram";
+import {
+  Rc07ChatStreamDemo,
+  RC07_CHAT_STREAM_DURATION,
+} from "./rc-07-chat-stream";
 
 export * from "./types";
 
@@ -218,6 +222,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE08_HOLOGRAM_DURATION,
     defaultProps: {},
     thumbnailFrame: 30,
+  },
+  {
+    ...getTiktokCatalogEntry("rc-07-chat-stream"),
+    component: Rc07ChatStreamDemo,
+    durationInFrames: RC07_CHAT_STREAM_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 210,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

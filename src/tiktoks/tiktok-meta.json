@@ -189,6 +189,12 @@
     ],
     "assets": []
   },
+  "rc-07-chat-stream": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": ["typing-indicator", "message-bubble", "caret"],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

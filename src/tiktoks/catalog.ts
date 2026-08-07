@@ -129,6 +129,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 8: a product card already rendered as a projection on frame one — cyan fringe, interlace, two irregular stutters — then the wrapper switches OFF for thirty frames and the same markup sits there flat, which is the entire argument; reveal, install line, and the projection resumes on a continuous flicker phase.",
   },
   {
+    id: "rc-07-chat-stream",
+    title: "RC-07 — ChatGPT",
+    description:
+      "Recreations, ep. 7: the assistant thread, style-of — a question typing itself into the composer, the bubble popping into the thread, three dots holding long enough to build the expectation, and an answer streaming word by word on an irregular cadence that starts fast and settles; the answer explains itself and the reveal just confirms it.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
