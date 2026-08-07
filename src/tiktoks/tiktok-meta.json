@@ -178,6 +178,17 @@
     "remocnComponents": ["signup-flow"],
     "assets": []
   },
+  "ae-08-hologram": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "hologram",
+      "soft-blur-in",
+      "glass-code-block",
+      "typewriter"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

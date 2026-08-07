@@ -123,6 +123,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Micro-tutorials, ep. 4: one unbroken take of a rendered signup flow — cursor decelerating into each field, characters filling, spinner resolving into a success toast — with three step labels riding clear of every click; then the argument over the finished screen and a loop that lands back on the opening frame.",
   },
   {
+    id: "ae-08-hologram",
+    title: "AE-08 — Hologram",
+    description:
+      "This is not After Effects, ep. 8: a product card already rendered as a projection on frame one — cyan fringe, interlace, two irregular stutters — then the wrapper switches OFF for thirty frames and the same markup sits there flat, which is the entire argument; reveal, install line, and the projection resumes on a continuous flicker phase.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

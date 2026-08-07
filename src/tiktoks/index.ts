@@ -74,6 +74,7 @@ import {
   Tut04FakeALiveDemoDemo,
   TUT04_FAKE_A_LIVE_DEMO_DURATION,
 } from "./tut-04-fake-a-live-demo";
+import { Ae08HologramDemo, AE08_HOLOGRAM_DURATION } from "./ae-08-hologram";
 
 export * from "./types";
 
@@ -210,6 +211,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: TUT04_FAKE_A_LIVE_DEMO_DURATION,
     defaultProps: {},
     thumbnailFrame: 120,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-08-hologram"),
+    component: Ae08HologramDemo,
+    durationInFrames: AE08_HOLOGRAM_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 30,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
