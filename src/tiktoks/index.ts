@@ -83,6 +83,10 @@ import {
   Eng04PickBackgroundDemo,
   ENG04_PICK_BACKGROUND_DURATION,
 } from "./eng-04-pick-background";
+import {
+  Tut05AnatomyOfADemoDemo,
+  TUT05_ANATOMY_DURATION,
+} from "./tut-05-anatomy-of-a-demo";
 
 export * from "./types";
 
@@ -240,6 +244,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: ENG04_PICK_BACKGROUND_DURATION,
     defaultProps: {},
     thumbnailFrame: 40,
+  },
+  {
+    ...getTiktokCatalogEntry("tut-05-anatomy-of-a-demo"),
+    component: Tut05AnatomyOfADemoDemo,
+    durationInFrames: TUT05_ANATOMY_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 300,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

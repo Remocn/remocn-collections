@@ -208,6 +208,23 @@
     ],
     "assets": []
   },
+  "tut-05-anatomy-of-a-demo": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "push-through",
+      "strikethrough-replace",
+      "spring-scale-in",
+      "tracking-in",
+      "per-character-rise",
+      "micro-scale-fade",
+      "button",
+      "cursor",
+      "toast",
+      "confetti"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

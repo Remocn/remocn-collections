@@ -1,0 +1,11 @@
+Build episode 5 of the "Micro-tutorials" TikTok series (1080x1920 @ 30fps, 18s, sound-off safe, loops): the four-beat structure of a 15-second product demo — hook, problem, demo, CTA — taught by dissecting one.
+
+The takeaway is "the timing is not negotiable", so the film refuses to fake the timing: the demo it dissects runs in **real time**. 450 frames, split 60 / 90 / 210 / 90 — exactly 2s, 3s, 7s, 3s — and the timeline's four segments are drawn at those same proportions, so the argument is the geometry: DEMO is half the bar. The readout counts real seconds and a viewer can count along.
+
+Two layers that never mix. The footage — a fake product demo for "Shipnote", light-stage throughout — lives in a `TransitionSeries`: `push-through` opens it out of the meta hook, then the beats join live, because a real demo hard-cuts between its beats. The analysis chrome is a sibling ABOVE that series: `per-character-rise` beat markers in ink on the footage, and a dark editor timeline panel pinned to the bottom. So the brief's "the bar must never be covered" is structural — the push-through scales and blurs the footage while the bar stays nailed to the frame.
+
+Inside the demo: one claim in big type that is readable almost immediately (`spring-scale-in`), a document that is obviously the old way with one struck line through the middle of it (`strikethrough-replace`, whose pinned white background is exactly the page it is standing on), a cursor that drives a draft to published start-to-finish with a real button state machine and a toast, and a CTA with the product name (`tracking-in`), one button and a short `confetti` burst.
+
+Closing: "Save this for your next launch" on the dark ground, then the playhead snaps home, the four segments empty, and the Remocn lockup lands on the exact composition frame 0 opens on — the loop is literally the timeline restarting.
+
+Two components in the brief could not do the job and were replaced rather than forced: `progress-steps` is a stepper (three connecting lines for four steps, one uniform `stepDuration`, no playhead) and would have flattened the one thing this film exists to show; `simulated-cursor` travels at a fixed 24 frames per leg with no easing, and constant velocity is the exact tell that gives a faked screen recording away, so the demo beat uses `use-cursor-path` + `cursor` instead.

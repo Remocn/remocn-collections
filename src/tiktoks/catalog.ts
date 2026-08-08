@@ -141,6 +141,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Engagement bait, ep. 4: four shaders auditioning at once in a 2x2 grid — voronoi, god rays, dithering, metaballs — and a solo that is not a cut but the option's own window opening to the full frame, so the other three are provably still running when the grid returns; then the vote, the promise, and the lockup on the point where all four fields meet.",
   },
   {
+    id: "tut-05-anatomy-of-a-demo",
+    title: "TUT-05 — Anatomy of a 15s demo",
+    description:
+      "Micro-tutorials, ep. 5: a fifteen-second product demo played in real time — hook, problem, demo, CTA at 2s, 3s, 7s, 3s — while an editor timeline runs underneath it with segments drawn at those same proportions, so the lesson is the geometry: the demo beat is half the bar, and the playhead never lies about it.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
