@@ -165,6 +165,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Micro-tutorials, ep. 6: one product card mounted on frame one and never touched again while four shader grounds pass underneath it — calm SaaS, AI, premium, cinematic — every join draining through the film's own vibeless grey, so \"the card never changed\" is proved rather than claimed.",
   },
   {
+    id: "eng-05-how-many-frames",
+    title: "ENG-05 — How many frames?",
+    description:
+      "Engagement bait, ep. 5: a headline stopped dead mid-rise, then the same animation at full speed and again six times slower so the character steps can be counted — and an answer derived from the component's own constants rather than asserted, because a quiz film only works if the number is true.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

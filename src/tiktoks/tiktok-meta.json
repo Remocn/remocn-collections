@@ -259,6 +259,16 @@
     ],
     "assets": []
   },
+  "eng-05-how-many-frames": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "per-character-rise",
+      "rolling-number",
+      "micro-scale-fade"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

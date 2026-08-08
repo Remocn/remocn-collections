@@ -99,6 +99,10 @@ import {
   Tut06BackgroundVibeDemo,
   TUT06_BACKGROUND_VIBE_DURATION,
 } from "./tut-06-background-vibe";
+import {
+  Eng05HowManyFramesDemo,
+  ENG05_HOW_MANY_FRAMES_DURATION,
+} from "./eng-05-how-many-frames";
 
 export * from "./types";
 
@@ -284,6 +288,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: TUT06_BACKGROUND_VIBE_DURATION,
     defaultProps: {},
     thumbnailFrame: 350,
+  },
+  {
+    ...getTiktokCatalogEntry("eng-05-how-many-frames"),
+    component: Eng05HowManyFramesDemo,
+    durationInFrames: ENG05_HOW_MANY_FRAMES_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 20,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),
