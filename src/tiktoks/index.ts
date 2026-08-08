@@ -111,6 +111,10 @@ import {
   Tut07NumbersAliveDemo,
   TUT07_NUMBERS_ALIVE_DURATION,
 } from "./tut-07-numbers-alive";
+import {
+  Eng06EightLinesDemo,
+  ENG06_8_LINES_DURATION,
+} from "./eng-06-8-lines-of-code";
 
 export * from "./types";
 
@@ -317,6 +321,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: TUT07_NUMBERS_ALIVE_DURATION,
     defaultProps: {},
     thumbnailFrame: 250,
+  },
+  {
+    ...getTiktokCatalogEntry("eng-06-8-lines-of-code"),
+    component: Eng06EightLinesDemo,
+    durationInFrames: ENG06_8_LINES_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 60,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

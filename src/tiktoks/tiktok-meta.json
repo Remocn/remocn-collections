@@ -1,7 +1,9 @@
 {
   "ae-01-liquid-metal": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "shader-liquid-metal",
       "soft-blur-in",
@@ -13,7 +15,9 @@
   },
   "ae-02-tv-power-off": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "tv-power-off",
       "spring-settle",
@@ -24,25 +28,42 @@
   },
   "rc-01-apple-keynote": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
-    "remocnComponents": ["backdrop", "soft-blur-in"],
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "backdrop",
+      "soft-blur-in"
+    ],
     "assets": []
   },
   "rc-02-stripe-gradient": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
-    "remocnComponents": ["shader-mesh-gradient", "soft-blur-in"],
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "shader-mesh-gradient",
+      "soft-blur-in"
+    ],
     "assets": []
   },
   "ae-03-matrix-headline": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
-    "remocnComponents": ["glass-code-block", "spring-settle"],
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "glass-code-block",
+      "spring-settle"
+    ],
     "assets": []
   },
   "ae-04-smoke-transition": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "smoke-dissolve",
       "per-character-rise",
@@ -54,7 +75,9 @@
   },
   "rc-03-ios-unlock": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "shader-mesh-gradient",
       "icon-star",
@@ -68,7 +91,9 @@
   },
   "tut-01-five-transitions": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "zoom-blur",
       "focus-pull",
@@ -82,7 +107,9 @@
   },
   "ae-05-handwrite": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "handwrite",
       "ink-underline",
@@ -95,13 +122,17 @@
   },
   "rc-04-the-matrix": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [],
     "assets": []
   },
   "eng-01-rate-transition": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "ripple-zoom",
       "shader-liquid-metal",
@@ -112,7 +143,9 @@
   },
   "ae-06-metaballs": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "shader-metaballs",
       "soft-blur-in",
@@ -124,7 +157,9 @@
   },
   "eng-02-ae-premiere-or-code": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "shader-gem-smoke",
       "bottom-up-letters",
@@ -134,19 +169,32 @@
   },
   "rc-05-1994-vhs": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
-    "remocnComponents": ["vhs-filter", "crt-screen"],
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "vhs-filter",
+      "crt-screen"
+    ],
     "assets": []
   },
   "tut-03-three-text-animations": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
-    "remocnComponents": ["shader-warp", "soft-blur-in", "per-character-rise"],
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "shader-warp",
+      "soft-blur-in",
+      "per-character-rise"
+    ],
     "assets": []
   },
   "ae-07-whip-pan-promo": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "whip-pan",
       "number-wheel",
@@ -158,13 +206,20 @@
   },
   "rc-06-shot-on-iphone": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
-    "remocnComponents": ["tracking-in", "soft-blur-in"],
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "tracking-in",
+      "soft-blur-in"
+    ],
     "assets": []
   },
   "eng-03-which-glitch": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "rgb-glitch-text",
       "sustained-glitch",
@@ -174,13 +229,19 @@
   },
   "tut-04-fake-a-live-demo": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
-    "remocnComponents": ["signup-flow"],
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "signup-flow"
+    ],
     "assets": []
   },
   "ae-08-hologram": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "hologram",
       "soft-blur-in",
@@ -191,13 +252,21 @@
   },
   "rc-07-chat-stream": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
-    "remocnComponents": ["typing-indicator", "message-bubble", "caret"],
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "typing-indicator",
+      "message-bubble",
+      "caret"
+    ],
     "assets": []
   },
   "eng-04-pick-background": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "shader-voronoi",
       "shader-god-rays",
@@ -210,7 +279,9 @@
   },
   "tut-05-anatomy-of-a-demo": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "push-through",
       "strikethrough-replace",
@@ -227,7 +298,9 @@
   },
   "ae-09-slot-machine-pricing": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "slot-machine-roll",
       "micro-scale-fade",
@@ -238,7 +311,9 @@
   },
   "rc-08-movie-texting": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "message-bubble",
       "typing-indicator",
@@ -248,7 +323,9 @@
   },
   "tut-06-background-vibe": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "shader-mesh-gradient",
       "shader-neuro-noise",
@@ -261,7 +338,9 @@
   },
   "eng-05-how-many-frames": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "per-character-rise",
       "rolling-number",
@@ -271,7 +350,9 @@
   },
   "ae-10-icons-alive": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "icon-rocket",
       "icon-heart",
@@ -284,7 +365,9 @@
   },
   "tut-07-numbers-alive": {
     "usesShaders": true,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [
       "rolling-number",
       "number-wheel",
@@ -298,8 +381,23 @@
   },
   "hello-tiktok": {
     "usesShaders": false,
-    "ownFiles": ["index.tsx"],
+    "ownFiles": [
+      "index.tsx"
+    ],
     "remocnComponents": [],
+    "assets": []
+  },
+  "eng-06-8-lines-of-code": {
+    "usesShaders": true,
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "shader-caustics",
+      "glass-code-block",
+      "rolling-number",
+      "soft-blur-in"
+    ],
     "assets": []
   }
 }

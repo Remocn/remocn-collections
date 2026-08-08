@@ -183,6 +183,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Micro-tutorials, ep. 7: one value, 12,480, animated three ways in the same place at the same size — counted for metrics, rolled on an odometer for revenue, and spun for the reveal — so the only thing a viewer can compare is the motion.",
   },
   {
+    id: "eng-06-8-lines-of-code",
+    title: "ENG-06 — 8 lines of code. Believe it?",
+    description:
+      "Engagement bait, ep. 6: a full-bleed caustics field that looks unmistakably expensive, the claim that it's eight lines of code, and then the eight lines themselves — real, runnable, frosted over the live shader so cause and effect share the frame — counted to 8 and cleared; the shader clock runs a cosine so frame 360 is frame 0.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

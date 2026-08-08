@@ -32,6 +32,12 @@ export interface ShaderCausticsProps {
   intensity?: number;
   /** Global time multiplier. */
   speed?: number;
+  /**
+   * Explicit shader clock in seconds — overrides the frame-derived clock
+   * (`frame / fps * speed`). Lets a caller drive the field on a custom curve,
+   * e.g. a cosine clock that returns to its start value for a seamless loop.
+   */
+  time?: number;
   className?: string;
 }
 
@@ -132,6 +138,7 @@ export function ShaderCaustics({
   scale = 5.2,
   intensity = 1,
   speed = 1,
+  time,
   className,
 }: ShaderCausticsProps) {
   const frame = useCurrentFrame();
@@ -197,7 +204,7 @@ export function ShaderCaustics({
 
     gl.viewport(0, 0, canvas.width, canvas.height);
     gl.uniform2f(uniforms.u_res, canvas.width, canvas.height);
-    gl.uniform1f(uniforms.u_time, (frame / fps) * speed);
+    gl.uniform1f(uniforms.u_time, time ?? (frame / fps) * speed);
     gl.uniform1f(uniforms.u_scale, scale);
     gl.uniform1f(uniforms.u_intensity, intensity);
     gl.uniform3fv(uniforms.u_floor, hexToRgb(colors[0]));
@@ -216,6 +223,7 @@ export function ShaderCaustics({
     frame,
     fps,
     speed,
+    time,
     scale,
     intensity,
     colors,
