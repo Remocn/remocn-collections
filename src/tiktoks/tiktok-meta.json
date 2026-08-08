@@ -282,6 +282,20 @@
     ],
     "assets": []
   },
+  "tut-07-numbers-alive": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "rolling-number",
+      "number-wheel",
+      "slot-machine-roll",
+      "shader-dot-orbit",
+      "soft-blur-in",
+      "tracking-in",
+      "micro-scale-fade"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

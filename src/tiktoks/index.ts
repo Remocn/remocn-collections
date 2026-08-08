@@ -107,6 +107,10 @@ import {
   Ae10IconsAliveDemo,
   AE10_ICONS_ALIVE_DURATION,
 } from "./ae-10-icons-alive";
+import {
+  Tut07NumbersAliveDemo,
+  TUT07_NUMBERS_ALIVE_DURATION,
+} from "./tut-07-numbers-alive";
 
 export * from "./types";
 
@@ -306,6 +310,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE10_ICONS_ALIVE_DURATION,
     defaultProps: {},
     thumbnailFrame: 30,
+  },
+  {
+    ...getTiktokCatalogEntry("tut-07-numbers-alive"),
+    component: Tut07NumbersAliveDemo,
+    durationInFrames: TUT07_NUMBERS_ALIVE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 250,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

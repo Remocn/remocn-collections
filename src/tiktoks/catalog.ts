@@ -177,6 +177,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 10: four Lucide icons on a 52-frame metronome — rocket, heart, flame, zap — each drawing itself and then doing the one thing it knows how to do, fitted to the beat without ever being slowed into something it isn't.",
   },
   {
+    id: "tut-07-numbers-alive",
+    title: "TUT-07 — Numbers alive",
+    description:
+      "Micro-tutorials, ep. 7: one value, 12,480, animated three ways in the same place at the same size — counted for metrics, rolled on an odometer for revenue, and spun for the reveal — so the only thing a viewer can compare is the motion.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

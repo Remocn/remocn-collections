@@ -1,0 +1,13 @@
+Build episode 7 of the "Micro-tutorials" TikTok series (1080x1920 @ 30fps, 14s, sound-off safe, loops): one value animated three ways, so the only thing a viewer can compare is the motion.
+
+12,480 in the same place at the same size in all three beats — counted for metrics, rolled on an odometer for revenue, spun for the reveal — each landing, holding, and only then being labelled, because a caption laid over the settle steals the one satisfying moment in the beat.
+
+The brief contradicts itself on which component is for what: its takeaway says "metrics roll, money spins" while its component table assigns `number-wheel` to metrics and `rolling-number` to revenue. Going with what the components actually do settles it, and settles a typographic problem at the same time. `number-wheel` is an odometer whose places roll over as they cross — a cash register — and it renders a real comma through `toLocaleString`, so it takes the money. `rolling-number` counts with a reveal band, which is a metrics counter, and its group separator is an EMPTY 0.34em spacer with no glyph, so it renders "12 480". On a metric a thin space reads as a styling choice; on "$12 480" it would read as broken. That is least-harm placement rather than a fix — the separator is shared-component typography and several shipped demos pass it values that cannot be resolved statically, so changing it is not this film's call.
+
+`slot-machine-roll` is a single staggered flip, not a spin (the AE-09 find), so the drama beat is a chain of flips through five values, each starting from the one the last landed on. Its hardcoded white background was fixed upstream to `transparent` — the same fix `tracking-in` already got — because on a dark stage it would have forced the reveal variant onto a white card and wrecked the comparison. Verified against its only existing consumer at 60.5 dB PSNR: anti-aliasing, not a visual change.
+
+Both counting components spend 80% of their Sequence on the count, so `speed` is what sets the count's real length rather than the Sequence being sized to it.
+
+Tabular figures are set once on the number's container and inherit into all three components — proportional digits make a number twitch sideways while it animates, which is the tell this whole category is judged on. `shader-dot-orbit` sits under everything as a lattice, pulled down by a radial rgba wash so it stays a texture rather than a subject.
+
+`fade-through` (a text component, not a transition) and `backdrop` (a fill-plus-inset frame, not a scrim) were not usable; the joins are hard cuts, which is also the most neutral join a comparison can have.
