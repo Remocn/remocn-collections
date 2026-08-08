@@ -91,6 +91,10 @@ import {
   Ae09SlotMachinePricingDemo,
   AE09_SLOT_MACHINE_DURATION,
 } from "./ae-09-slot-machine-pricing";
+import {
+  Rc08MovieTextingDemo,
+  RC08_MOVIE_TEXTING_DURATION,
+} from "./rc-08-movie-texting";
 
 export * from "./types";
 
@@ -262,6 +266,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: AE09_SLOT_MACHINE_DURATION,
     defaultProps: {},
     thumbnailFrame: 130,
+  },
+  {
+    ...getTiktokCatalogEntry("rc-08-movie-texting"),
+    component: Rc08MovieTextingDemo,
+    durationInFrames: RC08_MOVIE_TEXTING_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 270,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

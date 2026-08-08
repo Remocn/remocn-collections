@@ -236,6 +236,16 @@
     ],
     "assets": []
   },
+  "rc-08-movie-texting": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "message-bubble",
+      "typing-indicator",
+      "shader-grain-gradient"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

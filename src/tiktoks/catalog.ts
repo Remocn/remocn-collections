@@ -153,6 +153,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "This is not After Effects, ep. 9: a pricing card whose reels are already turning on frame one, decelerating from an eight-frame flip to a twenty-four — the spin is a chain of the component's one-step flips, not a plugin — landing $49 on $0 with every reel moving, a mechanical kick, and \"free forever\" underneath.",
   },
   {
+    id: "rc-08-movie-texting",
+    title: "RC-08 — Movie Texting",
+    description:
+      "Recreations, ep. 8: the film text-message scene — bubbles composited over a dark grainy frame with no phone anywhere, two typing indicators that start and stop without sending, and a reply that lands after the silence has done all the acting; the dread resolves into a bundle-size complaint.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
