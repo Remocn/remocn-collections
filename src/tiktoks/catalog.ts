@@ -159,6 +159,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Recreations, ep. 8: the film text-message scene — bubbles composited over a dark grainy frame with no phone anywhere, two typing indicators that start and stop without sending, and a reply that lands after the silence has done all the acting; the dread resolves into a bundle-size complaint.",
   },
   {
+    id: "tut-06-background-vibe",
+    title: "TUT-06 — Background = vibe",
+    description:
+      "Micro-tutorials, ep. 6: one product card mounted on frame one and never touched again while four shader grounds pass underneath it — calm SaaS, AI, premium, cinematic — every join draining through the film's own vibeless grey, so \"the card never changed\" is proved rather than claimed.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

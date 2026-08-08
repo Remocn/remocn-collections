@@ -95,6 +95,10 @@ import {
   Rc08MovieTextingDemo,
   RC08_MOVIE_TEXTING_DURATION,
 } from "./rc-08-movie-texting";
+import {
+  Tut06BackgroundVibeDemo,
+  TUT06_BACKGROUND_VIBE_DURATION,
+} from "./tut-06-background-vibe";
 
 export * from "./types";
 
@@ -273,6 +277,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: RC08_MOVIE_TEXTING_DURATION,
     defaultProps: {},
     thumbnailFrame: 270,
+  },
+  {
+    ...getTiktokCatalogEntry("tut-06-background-vibe"),
+    component: Tut06BackgroundVibeDemo,
+    durationInFrames: TUT06_BACKGROUND_VIBE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 350,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

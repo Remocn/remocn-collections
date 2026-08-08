@@ -246,6 +246,19 @@
     ],
     "assets": []
   },
+  "tut-06-background-vibe": {
+    "usesShaders": true,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "shader-mesh-gradient",
+      "shader-neuro-noise",
+      "shader-liquid-metal",
+      "shader-god-rays",
+      "soft-blur-in",
+      "tracking-in"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],
