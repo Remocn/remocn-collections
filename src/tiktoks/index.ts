@@ -87,6 +87,10 @@ import {
   Tut05AnatomyOfADemoDemo,
   TUT05_ANATOMY_DURATION,
 } from "./tut-05-anatomy-of-a-demo";
+import {
+  Ae09SlotMachinePricingDemo,
+  AE09_SLOT_MACHINE_DURATION,
+} from "./ae-09-slot-machine-pricing";
 
 export * from "./types";
 
@@ -251,6 +255,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: TUT05_ANATOMY_DURATION,
     defaultProps: {},
     thumbnailFrame: 300,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-09-slot-machine-pricing"),
+    component: Ae09SlotMachinePricingDemo,
+    durationInFrames: AE09_SLOT_MACHINE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 130,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

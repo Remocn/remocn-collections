@@ -147,6 +147,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Micro-tutorials, ep. 5: a fifteen-second product demo played in real time — hook, problem, demo, CTA at 2s, 3s, 7s, 3s — while an editor timeline runs underneath it with segments drawn at those same proportions, so the lesson is the geometry: the demo beat is half the bar, and the playhead never lies about it.",
   },
   {
+    id: "ae-09-slot-machine-pricing",
+    title: "AE-09 — Slot Machine Pricing",
+    description:
+      "This is not After Effects, ep. 9: a pricing card whose reels are already turning on frame one, decelerating from an eight-frame flip to a twenty-four — the spin is a chain of the component's one-step flips, not a plugin — landing $49 on $0 with every reel moving, a mechanical kick, and \"free forever\" underneath.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:

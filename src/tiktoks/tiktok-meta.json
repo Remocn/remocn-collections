@@ -225,6 +225,17 @@
     ],
     "assets": []
   },
+  "ae-09-slot-machine-pricing": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "slot-machine-roll",
+      "micro-scale-fade",
+      "glass-code-block",
+      "typewriter"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],
