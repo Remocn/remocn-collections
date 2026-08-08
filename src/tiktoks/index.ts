@@ -103,6 +103,10 @@ import {
   Eng05HowManyFramesDemo,
   ENG05_HOW_MANY_FRAMES_DURATION,
 } from "./eng-05-how-many-frames";
+import {
+  Ae10IconsAliveDemo,
+  AE10_ICONS_ALIVE_DURATION,
+} from "./ae-10-icons-alive";
 
 export * from "./types";
 
@@ -295,6 +299,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: ENG05_HOW_MANY_FRAMES_DURATION,
     defaultProps: {},
     thumbnailFrame: 20,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-10-icons-alive"),
+    component: Ae10IconsAliveDemo,
+    durationInFrames: AE10_ICONS_ALIVE_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 30,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

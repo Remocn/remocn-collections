@@ -269,6 +269,19 @@
     ],
     "assets": []
   },
+  "ae-10-icons-alive": {
+    "usesShaders": false,
+    "ownFiles": ["index.tsx"],
+    "remocnComponents": [
+      "icon-rocket",
+      "icon-heart",
+      "icon-flame",
+      "icon-zap",
+      "glass-code-block",
+      "typewriter"
+    ],
+    "assets": []
+  },
   "hello-tiktok": {
     "usesShaders": false,
     "ownFiles": ["index.tsx"],

@@ -171,6 +171,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Engagement bait, ep. 5: a headline stopped dead mid-rise, then the same animation at full speed and again six times slower so the character steps can be counted — and an answer derived from the component's own constants rather than asserted, because a quiz film only works if the number is true.",
   },
   {
+    id: "ae-10-icons-alive",
+    title: "AE-10 — Icons Alive",
+    description:
+      "This is not After Effects, ep. 10: four Lucide icons on a 52-frame metronome — rocket, heart, flame, zap — each drawing itself and then doing the one thing it knows how to do, fitted to the beat without ever being slowed into something it isn't.",
+  },
+  {
     id: "hello-tiktok",
     title: "Hello TikTok — the vertical stage",
     description:
