@@ -1,0 +1,30 @@
+{
+  "name": "remocn-html-in-canvas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "render": "node render.mjs",
+    "frames": "node render.mjs --sequence --scale 1",
+    "stills": "node stills.mjs",
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit"
+  },
+  "//": "Versions are pinned to the parent repo's EXACTLY, and there is no nested node_modules — everything resolves upward. A second copy of `remotion` inside a bundle that already has one gives every hook its own React context, and `useCurrentFrame` in the nested copy sits at 0 forever: a still film, with no error anywhere. This project uses nothing newer than 4.0.481 (AbsoluteFill, Sequence, Series, interpolate, spring, random, delayRender, TransitionSeries) and the renderer at that version already carries `chromeMode: chrome-for-testing`, which is the only thing html-in-canvas actually needs.",
+  "dependencies": {
+    "@paper-design/shaders-react": "0.0.76",
+    "@remotion/bundler": "4.0.481",
+    "@remotion/cli": "4.0.481",
+    "@remotion/google-fonts": "4.0.481",
+    "@remotion/player": "4.0.481",
+    "@remotion/renderer": "4.0.481",
+    "@remotion/transitions": "4.0.481",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.481"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "5.9.3"
+  }
+}

@@ -108,9 +108,17 @@ pulsing, no plus-suffix on numbers, no swirl / ripple.
 
 ## Render
 
-`NeonAurora` is raw WebGL, so `--gl=angle` is mandatory:
+`NeonAurora` is raw WebGL and comes out black under the default headless
+renderer. The ANGLE renderer is now set repo-wide in `remotion.config.ts`
+(`Config.setChromiumOpenGlRenderer("angle")`), so `--gl=angle` no longer has to
+be passed by hand:
 
 ```bash
-npx remotionb render sponsor-neon out/sponsor-neon.mp4 --gl=angle --crf=18 --jpeg-quality=90
+npx remotionb render sponsor-neon out/sponsor-neon.mp4 --crf=18 --jpeg-quality=90
 node scripts/render-frames.mjs sponsor-neon 20 95 190 250 285 345 375 425 560
 ```
+
+Caveat worth knowing: the config file is only read by the **CLI and Studio**. The
+Node APIs ignore it, which is why `scripts/render-frames.mjs` and
+`render-thumbs.mjs` pass `chromiumOptions: { gl: "angle" }` themselves — and why
+that stays necessary in any new script. Finals go at `--scale=2`.

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1785090946800,
+  "lastScanned": 1786352135627,
   "projectRoot": "/Users/dev_wandry/projects/opensource/remocn-demo",
   "techStack": {
     "languages": [
@@ -42,7 +42,7 @@
     "runtime": null
   },
   "build": {
-    "buildCommand": "npx tsc --noEmit 2>&1 | head -20; echo \"--- error count ---\"; npx tsc --noEmit 2>&1 | grep -c \"error TS\" || echo 0",
+    "buildCommand": "npm run build",
     "testCommand": null,
     "lintCommand": "npm run lint",
     "devCommand": "npm run dev",
@@ -69,15 +69,18 @@
       "scripts",
       "src"
     ],
-    "gitBranches": null
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
   },
   "customNotes": [],
   "directoryMap": {
     "out": {
       "path": "out",
       "purpose": "Build output",
-      "fileCount": 65,
-      "lastAccessed": 1785090946738,
+      "fileCount": 71,
+      "lastAccessed": 1786352135599,
       "keyFiles": [
         "agent-skill.mp4",
         "agent-skills.mp4",
@@ -90,7 +93,7 @@
       "path": "public",
       "purpose": "Public files",
       "fileCount": 19,
-      "lastAccessed": 1785090946741,
+      "lastAccessed": 1786352135606,
       "keyFiles": [
         "bg.png",
         "emoji.gif",
@@ -102,21 +105,21 @@
     "scratch-out": {
       "path": "scratch-out",
       "purpose": null,
-      "fileCount": 972,
-      "lastAccessed": 1785090946770,
+      "fileCount": 977,
+      "lastAccessed": 1786352135612,
       "keyFiles": [
         "a745.png",
         "a800.png",
         "a870.png",
-        "acts.png",
-        "acts2.png"
+        "ab-1205.png",
+        "ab-1240.png"
       ]
     },
     "scripts": {
       "path": "scripts",
       "purpose": "Build/utility scripts",
       "fileCount": 8,
-      "lastAccessed": 1785090946772,
+      "lastAccessed": 1786352135613,
       "keyFiles": [
         "build-registry.mjs",
         "frames.mjs",
@@ -128,15 +131,15 @@
     "src": {
       "path": "src",
       "purpose": "Source code",
-      "fileCount": 0,
-      "lastAccessed": 1785090946772,
+      "fileCount": 1,
+      "lastAccessed": 1786352135613,
       "keyFiles": []
     },
     "styles": {
       "path": "styles",
       "purpose": null,
       "fileCount": 1,
-      "lastAccessed": 1785090946773,
+      "lastAccessed": 1786352135613,
       "keyFiles": [
         "global.css"
       ]
@@ -145,24 +148,17 @@
       "path": "tegami-launch",
       "purpose": null,
       "fileCount": 2,
-      "lastAccessed": 1785090946773,
+      "lastAccessed": 1786352135614,
       "keyFiles": [
         "SCRIPT.md",
         "STORYBOARD.md"
       ]
     },
-    "types": {
-      "path": "types",
-      "purpose": "Type definitions",
-      "fileCount": 0,
-      "lastAccessed": 1785090946773,
-      "keyFiles": []
-    },
     "src/app": {
       "path": "src/app",
       "purpose": "Application code",
       "fileCount": 2,
-      "lastAccessed": 1785090946777,
+      "lastAccessed": 1786352135616,
       "keyFiles": [
         "layout.tsx",
         "page.tsx"
@@ -172,25 +168,18 @@
       "path": "src/components",
       "purpose": "UI components",
       "fileCount": 11,
-      "lastAccessed": 1785090946778,
+      "lastAccessed": 1786352135617,
       "keyFiles": [
         "app-sidebar.tsx",
         "code-block-command.tsx",
         "copy-button.tsx"
       ]
     },
-    "src/helpers": {
-      "path": "src/helpers",
-      "purpose": "Helper functions",
-      "fileCount": 0,
-      "lastAccessed": 1785090946778,
-      "keyFiles": []
-    },
     "src/lib": {
       "path": "src/lib",
       "purpose": "Library code",
-      "fileCount": 5,
-      "lastAccessed": 1785090946779,
+      "fileCount": 6,
+      "lastAccessed": 1786352135617,
       "keyFiles": [
         "demo-assets.ts",
         "demo-page-data.ts",
@@ -201,103 +190,12 @@
       "path": "src/types",
       "purpose": "Type definitions",
       "fileCount": 1,
-      "lastAccessed": 1785090946779,
+      "lastAccessed": 1786352135617,
       "keyFiles": [
         "culori.d.ts"
       ]
     }
   },
-  "hotPaths": [
-    {
-      "path": "src/demos/introducing-opus-5/index.tsx",
-      "accessCount": 26,
-      "lastAccessed": 1784922033047,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/index.ts",
-      "accessCount": 8,
-      "lastAccessed": 1785168806444,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/introducing-opus-5/theme.ts",
-      "accessCount": 4,
-      "lastAccessed": 1784923352747,
-      "type": "file"
-    },
-    {
-      "path": "scripts/frames.mjs",
-      "accessCount": 4,
-      "lastAccessed": 1785168860423,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/introducing-opus-5/motion.ts",
-      "accessCount": 2,
-      "lastAccessed": 1784921831579,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/catalog.ts",
-      "accessCount": 2,
-      "lastAccessed": 1785168812412,
-      "type": "file"
-    },
-    {
-      "path": "src/components/remocn/spring-settle.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1784918454669,
-      "type": "file"
-    },
-    {
-      "path": "src/components/remocn/slide-swap.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1784918454735,
-      "type": "file"
-    },
-    {
-      "path": "src/components/remocn/transition-rail.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1784918464974,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/introducing-opus-5/STORYBOARD.md",
-      "accessCount": 1,
-      "lastAccessed": 1784918963802,
-      "type": "file"
-    },
-    {
-      "path": "src/demos/introducing-opus-5/SCRIPT.md",
-      "accessCount": 1,
-      "lastAccessed": 1784918975325,
-      "type": "file"
-    },
-    {
-      "path": "src/thumbnails/index.ts",
-      "accessCount": 1,
-      "lastAccessed": 1784923150487,
-      "type": "file"
-    },
-    {
-      "path": "src/thumbnails/kit.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1784923150754,
-      "type": "file"
-    },
-    {
-      "path": "src/thumbnails/shadcn-aria.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1784923157938,
-      "type": "file"
-    },
-    {
-      "path": "src/thumbnails/introducing-opus-5.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1784923379720,
-      "type": "file"
-    }
-  ],
+  "hotPaths": [],
   "userDirectives": []
 }

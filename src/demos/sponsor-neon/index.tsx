@@ -420,22 +420,34 @@ const AuthVisual: React.FC<{ local: number }> = ({ local }) => (
   />
 );
 
+/**
+ * The three headings are camelCase identifiers, not sentences — Neon sells a
+ * backend "for apps and agents", so its features are named the way the code
+ * that calls them is named. All three carry it, because one beat in a different
+ * case would read as a typo rather than as a register.
+ *
+ * Note the consequence for motion: `Words` staggers on spaces, and a camelCase
+ * heading is a single token, so the lead now arrives as ONE mass on the X
+ * travel with a single opacity ramp instead of a word cascade. That is fine —
+ * and it is why the sublines keep their normal sentence casing, since the
+ * cascade still has to live somewhere in the beat.
+ */
 const BEATS: Beat[] = [
   {
     index: "01",
-    lead: "Instant branching",
+    lead: "instantBranching",
     rest: "Develop and test with efficient copies of any database",
     visual: BranchVisual,
   },
   {
     index: "02",
-    lead: "Advanced autoscaling",
+    lead: "advancedAutoscaling",
     rest: "Never overpay for resources you don't use",
     visual: AutoscaleVisual,
   },
   {
     index: "03",
-    lead: "Managed Better Auth",
+    lead: "managedBetterAuth",
     rest: "User authentication and management built into the database",
     visual: AuthVisual,
   },

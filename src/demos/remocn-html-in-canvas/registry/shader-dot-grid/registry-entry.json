@@ -1,0 +1,14 @@
+{
+  "name": "shader-dot-grid",
+  "type": "registry:component",
+  "title": "Shader Dot Grid",
+  "description": "A lattice of circles, diamonds, squares or triangles that travels across the frame. The underlying pattern is static, so the travel is driven off the Remotion frame and wrapped on the lattice's own period — it never runs out of offset range and every frame is a pure function of the clock.",
+  "dependencies": ["@paper-design/shaders-react"],
+  "files": [
+    {
+      "path": "shader-dot-grid/index.tsx",
+      "type": "registry:component",
+      "target": "components/remocn/shader-dot-grid.tsx"
+    }
+  ]
+}

@@ -241,7 +241,6 @@ export const Swap: React.FC<SceneProps> = ({ local, dwell, lead }) => {
                 width: DEP_W,
                 height: DEP_H,
                 border: `2px dotted rgba(10,10,10,${0.34 + arrived * 0.34})`,
-                borderRadius: 10,
                 background: "#ffffff",
                 display: "flex",
                 alignItems: "center",

@@ -51,6 +51,19 @@ export const AMBER = "#f59e0b";
 /** wires read as failure only in the teardown beat */
 export const BREAK = "#dc2626";
 
+/**
+ * The mark's disc in the reveal.
+ *
+ * NOT a brand value. LaunchFast's disc is `#000` — `--color-branding` and
+ * `--color-launchfast` both resolve to it, and the film's whole design thesis
+ * is that a product selling "bring your own provider" has no colour of its own
+ * because the colour is whatever you plug in. A red disc contradicts both, and
+ * it also spends chroma the cut had reserved for exactly one moment (the amber
+ * star rating). Kept as its own token rather than inlined so reverting is one
+ * line: put `INK` back on `discColor` in `scenes/reveal.tsx`.
+ */
+export const MARK_RED = "#dc2626";
+
 // --- texture --------------------------------------------------------------
 
 /**

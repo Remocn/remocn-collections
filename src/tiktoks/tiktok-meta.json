@@ -141,6 +141,20 @@
     ],
     "assets": []
   },
+  "tut-02-stop-hard-cuts": {
+    "usesShaders": true,
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "focus-pull",
+      "ripple-zoom",
+      "shader-mesh-gradient",
+      "soft-blur-in",
+      "micro-scale-fade"
+    ],
+    "assets": []
+  },
   "ae-06-metaballs": {
     "usesShaders": true,
     "ownFiles": [
@@ -396,6 +410,20 @@
       "shader-caustics",
       "glass-code-block",
       "rolling-number",
+      "soft-blur-in"
+    ],
+    "assets": []
+  },
+  "ae-11-god-rays": {
+    "usesShaders": true,
+    "ownFiles": [
+      "index.tsx"
+    ],
+    "remocnComponents": [
+      "shader-god-rays",
+      "focus-blur-resolve",
+      "glass-code-block",
+      "typewriter",
       "soft-blur-in"
     ],
     "assets": []

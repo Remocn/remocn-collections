@@ -14,6 +14,12 @@ export function SiteHeader() {
           Remocn Demo
         </Link>
         <nav className="flex items-center gap-1">
+          <Link
+            href="/tiktok"
+            className="rounded-md px-3 py-1.5 text-base text-muted-foreground hover:bg-accent hover:text-accent-foreground sm:text-sm"
+          >
+            TikTok
+          </Link>
           <a
             href="https://remocn.dev"
             target="_blank"

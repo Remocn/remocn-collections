@@ -75,6 +75,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
       "Engagement bait, ep. 1: one ripple-zoom, three times, nothing else — amber, deep-blue and chrome liquid metal traded with identical hits so the viewer can study the cut; the third ripple lands back on the frame-0 amber and the restart reads as a fourth hit.",
   },
   {
+    id: "tut-02-stop-hard-cuts",
+    title: "TUT-02 — Stop using hard cuts",
+    description:
+      "Micro-tutorials, ep. 2: the same two scenes joined three ways — a hard cut that reads as a mistake, a focus-pull that reads as intent, a ripple-zoom that reads as a moment — on one unchanging mesh ground; recap stack, lockup.",
+  },
+  {
     id: "ae-06-metaballs",
     title: "AE-06 — Metaballs",
     description:
@@ -187,6 +193,12 @@ export const tiktokCatalog: TiktokCatalogEntry[] = [
     title: "ENG-06 — 8 lines of code. Believe it?",
     description:
       "Engagement bait, ep. 6: a full-bleed caustics field that looks unmistakably expensive, the claim that it's eight lines of code, and then the eight lines themselves — real, runnable, frosted over the live shader so cause and effect share the frame — counted to 8 and cleared; the shader clock runs a cosine so frame 360 is frame 0.",
+  },
+  {
+    id: "ae-11-god-rays",
+    title: "AE-11 — God Rays",
+    description:
+      "This is not After Effects, ep. 11: one warm light source streaming from the upper right, a title that sits in silhouette and then resolves out of the haze, six lines of code behind frosted glass — and a white blowout the loop cuts inside of, so the seam reads as a camera recovering.",
   },
   {
     id: "hello-tiktok",

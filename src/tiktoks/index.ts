@@ -46,6 +46,10 @@ import {
   ENG01_RATE_TRANSITION_DURATION,
 } from "./eng-01-rate-transition";
 import {
+  Tut02StopHardCutsDemo,
+  TUT02_STOP_HARD_CUTS_DURATION,
+} from "./tut-02-stop-hard-cuts";
+import {
   Ae06MetaballsDemo,
   AE06_METABALLS_DURATION,
 } from "./ae-06-metaballs";
@@ -115,6 +119,7 @@ import {
   Eng06EightLinesDemo,
   ENG06_8_LINES_DURATION,
 } from "./eng-06-8-lines-of-code";
+import { Ae11GodRaysDemo, AE11_GOD_RAYS_DURATION } from "./ae-11-god-rays";
 
 export * from "./types";
 
@@ -195,6 +200,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: ENG01_RATE_TRANSITION_DURATION,
     defaultProps: {},
     thumbnailFrame: 30,
+  },
+  {
+    ...getTiktokCatalogEntry("tut-02-stop-hard-cuts"),
+    component: Tut02StopHardCutsDemo,
+    durationInFrames: TUT02_STOP_HARD_CUTS_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 25,
   },
   {
     ...getTiktokCatalogEntry("ae-06-metaballs"),
@@ -328,6 +340,13 @@ export const tiktoks: Tiktok[] = [
     durationInFrames: ENG06_8_LINES_DURATION,
     defaultProps: {},
     thumbnailFrame: 60,
+  },
+  {
+    ...getTiktokCatalogEntry("ae-11-god-rays"),
+    component: Ae11GodRaysDemo,
+    durationInFrames: AE11_GOD_RAYS_DURATION,
+    defaultProps: {},
+    thumbnailFrame: 70,
   },
   {
     ...getTiktokCatalogEntry("hello-tiktok"),

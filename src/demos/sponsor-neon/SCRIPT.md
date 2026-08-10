@@ -12,14 +12,21 @@ Everything except the hook is **Neon's own copy, verbatim from neon.com**
 the lead/continuation split *is* the sentence structure; the spot's own lines
 (hook, beat labels, stat caption) carry none.
 
+**The three beat headings are the one deliberate departure**: they are set as
+camelCase identifiers rather than as Neon's sentence-case feature names, because
+Neon sells a backend *for apps and agents* and this names its features the way
+the code calling them is named. The sublines keep normal sentence casing — a
+camelCase heading is a single token, so the per-word stagger has to live in the
+subline instead.
+
 | # | beat | on-screen copy (locked) |
 |---|------|--------------------------|
 | 1 | Hook | Say hello to my new sponsor |
 | 2 | Reveal | NEON · A Databricks company |
 | 3 | Heading | Neon is the Postgres backend designed for apps and agents. / Cloud primitives for the AI Engineering era. |
-| 4 | Beat 01 | Instant branching / Develop and test with efficient copies of any database |
-| 5 | Beat 02 | Advanced autoscaling / Never overpay for resources you don't use |
-| 6 | Beat 03 | Managed Better Auth / User authentication and management built into the database |
+| 4 | Beat 01 | `instantBranching` / Develop and test with efficient copies of any database |
+| 5 | Beat 02 | `advancedAutoscaling` / Never overpay for resources you don't use |
+| 6 | Beat 03 | `managedBetterAuth` / User authentication and management built into the database |
 | 7 | Proof | 12,000,000 / Postgres databases started daily |
 | 8 | CTA | `$ npx neon@latest init` / Integrate with a single command and the LLM does the hard work |
 | 9 | Outro | Remocn ✕ NEON |

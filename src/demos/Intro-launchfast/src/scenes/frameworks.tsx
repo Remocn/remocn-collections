@@ -24,14 +24,40 @@ import { INK, MUTED, SANS } from "../theme";
 const CARD_W = 380;
 const CARD_H = 292;
 const GAP = 60;
-const LEFT = (1920 - (3 * CARD_W + 2 * GAP)) / 2;
-const TOP = 286;
+/** the row's vertical centre line — every card is centred on it, whatever its size */
+const MID_Y = 432;
 
 const KITS = [
-  { id: "astro", name: "Astro", file: "astro.svg", h: 108 },
-  { id: "nextjs", name: "Next.js", file: "nextjs.svg", h: 100 },
-  { id: "sveltekit", name: "SvelteKit", file: "sveltekit.svg", h: 108 },
+  // `k` scales this card against the others. Astro is the lead here, so it is
+  // physically bigger rather than just scaled up: the marquee has to fit round
+  // whichever card it lands on, and a `scale` transform leaves the layout box
+  // at its old size, so the frame would sit inside a card it is meant to
+  // enclose. Size the box, and let everything else be measured from it.
+  { id: "astro", name: "Astro", file: "astro.svg", h: 108, k: 1.2 },
+  { id: "nextjs", name: "Next.js", file: "nextjs.svg", h: 100, k: 1 },
+  { id: "sveltekit", name: "SvelteKit", file: "sveltekit.svg", h: 108, k: 1 },
 ];
+
+/**
+ * Laid out by accumulation, not by `i * (CARD_W + GAP)` — once one card is a
+ * different width, an index-times-pitch formula puts every card after it in
+ * the wrong place, and the marquee (which used the same formula) in a fourth
+ * wrong place of its own.
+ */
+const LAYOUT = (() => {
+  const boxes = KITS.map((kit) => ({
+    w: CARD_W * kit.k,
+    h: CARD_H * kit.k,
+  }));
+  const total =
+    boxes.reduce((sum, b) => sum + b.w, 0) + GAP * (KITS.length - 1);
+  let x = (1920 - total) / 2;
+  return boxes.map((b) => {
+    const box = { x, y: MID_Y - b.h / 2, w: b.w, h: b.h };
+    x += b.w + GAP;
+    return box;
+  });
+})();
 
 const MODULES = [
   "auth",
@@ -66,7 +92,20 @@ export const Frameworks: React.FC<SceneProps> = ({ local, dwell, lead }) => {
     { ...CLAMP, easing: EXPO },
   );
   const pos = idx === 0 ? 0 : prev + (idx - prev) * Math.max(0, t);
-  const markX = LEFT + pos * (CARD_W + GAP);
+
+  // The marquee is interpolated between LAYOUT boxes rather than stepped by a
+  // pitch, so it grows and shrinks as it travels between cards of different
+  // sizes — it is always the shape of whatever it is currently enclosing.
+  const lo = LAYOUT[Math.floor(pos)] ?? LAYOUT[0];
+  const hi = LAYOUT[Math.min(LAYOUT.length - 1, Math.ceil(pos))] ?? LAYOUT[0];
+  const f = pos - Math.floor(pos);
+  const lerp = (a: number, b: number) => a + (b - a) * f;
+  const mark = {
+    x: lerp(lo.x, hi.x),
+    y: lerp(lo.y, hi.y),
+    w: lerp(lo.w, hi.w),
+    h: lerp(lo.h, hi.h),
+  };
 
   return (
     <AbsoluteFill>
@@ -74,15 +113,16 @@ export const Frameworks: React.FC<SceneProps> = ({ local, dwell, lead }) => {
         <AbsoluteFill>
           {KITS.map((kit, i) => {
             const near = 1 - Math.min(1, Math.abs(pos - i));
+            const box = LAYOUT[i];
             return (
               <div
                 key={kit.id}
                 style={{
                   position: "absolute",
-                  left: LEFT + i * (CARD_W + GAP),
-                  top: TOP,
-                  width: CARD_W,
-                  height: CARD_H,
+                  left: box.x,
+                  top: box.y,
+                  width: box.w,
+                  height: box.h,
                   border: "2px dotted rgba(10,10,10,0.26)",
                   borderRadius: 16,
                   background: "#ffffff",
@@ -90,21 +130,27 @@ export const Frameworks: React.FC<SceneProps> = ({ local, dwell, lead }) => {
                   flexDirection: "column",
                   alignItems: "center",
                   justifyContent: "center",
-                  gap: 26,
+                  gap: 26 * kit.k,
                   // the selected card lifts a hair — a consequence of the
                   // marquee's position, not a second timeline
                   scale: 1 + near * 0.035,
                   opacity: 0.55 + near * 0.45,
                 }}
               >
+                {/* the contents scale with the box: a bigger card holding the
+                    same small mark reads as an empty card, not a lead one */}
                 <Img
                   src={logoSrc(kit.file)}
-                  style={{ height: kit.h, width: "auto", maxWidth: 260 }}
+                  style={{
+                    height: kit.h * kit.k,
+                    width: "auto",
+                    maxWidth: 260 * kit.k,
+                  }}
                 />
                 <div
                   style={{
                     fontFamily: SANS,
-                    fontSize: 30,
+                    fontSize: 30 * kit.k,
                     fontWeight: 500,
                     color: INK,
                   }}
@@ -119,10 +165,10 @@ export const Frameworks: React.FC<SceneProps> = ({ local, dwell, lead }) => {
           <div
             style={{
               position: "absolute",
-              left: markX - 16,
-              top: TOP - 16,
-              width: CARD_W + 32,
-              height: CARD_H + 32,
+              left: mark.x - 16,
+              top: mark.y - 16,
+              width: mark.w + 32,
+              height: mark.h + 32,
               border: "3px dotted rgba(10,10,10,0.72)",
               borderRadius: 22,
               opacity: fadeIn(local, lead + 4, 8),

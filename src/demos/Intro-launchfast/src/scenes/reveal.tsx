@@ -13,7 +13,7 @@ import {
 } from "../motion";
 import { LaunchFastMark } from "../logo";
 import { Depth, Words } from "../stage";
-import { AXIS, H, INK, MUTED, PAPER, SANS, W } from "../theme";
+import { AXIS, H, INK, MARK_RED, MUTED, PAPER, SANS, W } from "../theme";
 
 /**
  * BEAT 1 — the mark builds itself, in one continuous move.
@@ -245,7 +245,10 @@ export const Reveal: React.FC<SceneProps> = ({ local, dwell }) => {
             fill={1}
             streaks={streaks}
             glyph={PAPER}
-            discColor={INK}
+            // the porthole follows `discColor` by default, so it turns red with
+            // the disc — correct, since the window shows whatever is behind the
+            // glyph, and behind the glyph is now the disc
+            discColor={MARK_RED}
           />
           {/* the gap lives INSIDE the clipped box: a `gap` on the row would be
               sixty pixels of layout even while the word is zero wide, which is

@@ -17,12 +17,12 @@ agent-skills: DIVERGED number-wheel -> bundling local copy
 agent-skills: DIVERGED select -> bundling local copy
 agent-skills: DIVERGED select-item -> bundling local copy
 agent-skills: DIVERGED sheet -> bundling local copy
+agent-skills: DIVERGED short-slide-down -> bundling local copy
 agent-skills: DIVERGED terminal-simulator -> bundling local copy
 agent-skills: DIVERGED x-followers-overview -> bundling local copy
 agent-skills: dep backdrop
 agent-skills: dep caret
 agent-skills: dep remocn-ui
-agent-skills: dep short-slide-down
 agent-skills: dep spinner
 agent-skills: unpublished use-alert-dialog-transition.ts -> bundled
 agent-skills: unpublished use-blur-in-transition.ts -> bundled
@@ -80,6 +80,13 @@ chat-transition-variants: dep shader-simplex-noise
 chat-transition-variants: dep typing-indicator
 chat-transition-variants: unpublished bubble-bloom.tsx -> bundled
 chat-transition-variants: unpublished message-send.tsx -> bundled
+fable-flipbook: DIVERGED typewriter -> bundling local copy
+fable-flipbook: dep caret
+fable-flipbook: dep remocn-ui
+fable-flipbook: dep shader-grain-gradient
+fable-showcases: DIVERGED rolling-number -> bundling local copy
+fable-showcases: DIVERGED soft-blur-in -> bundling local copy
+fable-showcases: dep shader-grain-gradient
 fonttrio: DIVERGED blur-in -> bundling local copy
 fonttrio: DIVERGED glass-code-block -> bundling local copy
 fonttrio: DIVERGED rolling-number -> bundling local copy
@@ -89,6 +96,9 @@ fonttrio: dep backdrop
 fonttrio: dep remocn-ui
 fonttrio: dep shared-axis-z
 fonttrio: unpublished use-blur-in-transition.ts -> bundled
+introducing-mintlify: DIVERGED line-by-line-slide -> bundling local copy
+introducing-mintlify: DIVERGED per-word-crossfade -> bundling local copy
+introducing-mintlify: DIVERGED short-slide-right -> bundling local copy
 introducing-nextjs: DIVERGED focus-pull -> bundling local copy
 introducing-nextjs: DIVERGED grain-dissolve -> bundling local copy
 introducing-nextjs: DIVERGED push-through -> bundling local copy
@@ -98,6 +108,9 @@ introducing-nextjs: DIVERGED whip-pan -> bundling local copy
 introducing-nextjs: dep caret
 introducing-nextjs: dep remocn-ui
 introducing-nextjs: dep shader-grain-gradient
+introducing-opus-5: DIVERGED slide-swap -> bundling local copy
+introducing-opus-5: DIVERGED spring-settle -> bundling local copy
+introducing-opus-5: unpublished transition-rail.tsx -> bundled
 introducing-prisma-grok: DIVERGED focus-pull -> bundling local copy
 introducing-prisma-grok: DIVERGED glass-code-block -> bundling local copy
 introducing-prisma-grok: DIVERGED push-through -> bundling local copy
@@ -107,11 +120,13 @@ introducing-prisma: DIVERGED focus-pull -> bundling local copy
 introducing-prisma: DIVERGED kinetic-center-build -> bundling local copy
 introducing-prisma: DIVERGED line-by-line-slide -> bundling local copy
 introducing-prisma: DIVERGED push-through -> bundling local copy
+introducing-prisma: DIVERGED shader-gem-smoke -> bundling local copy
 introducing-prisma: DIVERGED whip-pan -> bundling local copy
 introducing-prisma: unpublished prism-refraction.tsx -> bundled
 introducing-prisma: unpublished prisma-studio.tsx -> bundled
 introducing-prisma: unpublished relation-graph.tsx -> bundled
-introducing-prisma: unpublished shader-gem-smoke.tsx -> bundled
+introducing-remocn-studio: DIVERGED focus-pull -> bundling local copy
+introducing-remocn-studio: DIVERGED push-through -> bundling local copy
 introducing-remocn: DIVERGED kinetic-center-build -> bundling local copy
 introducing-remocn: DIVERGED line-by-line-slide -> bundling local copy
 introducing-remocn: DIVERGED scale-down-fade -> bundling local copy
@@ -142,6 +157,10 @@ introducing-shadcn: dep shader-dithering
 introducing-shadcn: dep shader-simplex-noise
 introducing-shadcn: dep shader-smoke-ring
 introducing-shadcn: dep shader-swirl
+introducing-shadscan: DIVERGED ascii-dissolve -> bundling local copy
+introducing-shadscan: DIVERGED focus-pull -> bundling local copy
+introducing-shadscan: DIVERGED push-through -> bundling local copy
+introducing-shadscan: DIVERGED whip-pan -> bundling local copy
 introducing-tenkit: DIVERGED focus-pull -> bundling local copy
 introducing-tenkit: DIVERGED push-through -> bundling local copy
 introducing-tenkit: DIVERGED whip-pan -> bundling local copy
@@ -155,15 +174,18 @@ introducing-videorc: DIVERGED line-by-line-slide -> bundling local copy
 introducing-videorc: DIVERGED push-through -> bundling local copy
 introducing-videorc: DIVERGED whip-pan -> bundling local copy
 introducing-videorc: dep shader-grain-gradient
+jitter-check-bg: dep shader-simplex-noise
+jitter-check-bg: dep shared-axis-z
+jitter-check: dep shared-axis-z
+llms-txt-variants: DIVERGED ascii-dissolve -> bundling local copy
 llms-txt-variants: DIVERGED scale-down-fade -> bundling local copy
 llms-txt-variants: dep shader-simplex-noise
-llms-txt-variants: unpublished ascii-dissolve.tsx -> bundled
+llms-txt: DIVERGED ascii-dissolve -> bundling local copy
 llms-txt: DIVERGED line-by-line-slide -> bundling local copy
 llms-txt: DIVERGED scale-down-fade -> bundling local copy
 llms-txt: DIVERGED short-slide-right -> bundling local copy
 llms-txt: dep shader-simplex-noise
 llms-txt: dep shader-smoke-ring
-llms-txt: unpublished ascii-dissolve.tsx -> bundled
 new-transitions: DIVERGED blur-out-up -> bundling local copy
 new-transitions: DIVERGED dither-dissolve -> bundling local copy
 new-transitions: DIVERGED focus-pull -> bundling local copy
@@ -318,9 +340,10 @@ render-sdk: dep backdrop
 render-sdk: dep remocn-ui
 render-sdk: dep shared-axis-z
 render-sdk: unpublished use-blur-in-transition.ts -> bundled
+router-rebuild: DIVERGED spring-settle -> bundling local copy
 shadcn-aria: DIVERGED push-through -> bundling local copy
+shadcn-aria: DIVERGED shader-caustics -> bundling local copy
 shadcn-aria: DIVERGED soft-blur-in -> bundling local copy
-shadcn-aria: unpublished shader-caustics.tsx -> bundled
 shadcn-ui: DIVERGED blur-in -> bundling local copy
 shadcn-ui: DIVERGED glass-code-block -> bundling local copy
 shadcn-ui: DIVERGED rolling-number -> bundling local copy
@@ -347,6 +370,12 @@ shieldcn: DIVERGED terminal-simulator -> bundling local copy
 shieldcn: dep remocn-ui
 shieldcn: dep shader-grain-gradient
 shieldcn: unpublished use-blur-in-transition.ts -> bundled
+showcases: DIVERGED rolling-number -> bundling local copy
+showcases: DIVERGED smoke-dissolve -> bundling local copy
+showcases: DIVERGED soft-blur-in -> bundling local copy
+showcases: DIVERGED whip-pan -> bundling local copy
+showcases: dep shader-simplex-noise
+showcases: dep shader-smoke-ring
 signup-flow: DIVERGED blur-in -> bundling local copy
 signup-flow: DIVERGED button -> bundling local copy
 signup-flow: DIVERGED cursor -> bundling local copy
@@ -364,6 +393,10 @@ signup-flow: unpublished use-toast-transition.ts -> bundled
 skill-changelog: DIVERGED rolling-number -> bundling local copy
 skill-changelog: dep remocn-ui
 skill-changelog: unpublished dynamic-grid.tsx -> bundled
+sponsor-21st: DIVERGED blur-out-up -> bundling local copy
+sponsor-21st: DIVERGED soft-blur-in -> bundling local copy
+sponsor-21st: dep shader-mesh-gradient
+sponsor-21st: dep shader-smoke-ring
 sponsor-canadian-ai: DIVERGED focus-pull -> bundling local copy
 sponsor-canadian-ai: DIVERGED push-through -> bundling local copy
 sponsor-canadian-ai: DIVERGED soft-blur-in -> bundling local copy
@@ -374,6 +407,7 @@ sponsor-gramotion: DIVERGED push-through -> bundling local copy
 sponsor-gramotion: DIVERGED soft-blur-in -> bundling local copy
 sponsor-ln: DIVERGED soft-blur-in -> bundling local copy
 sponsor-ln: dep backdrop
+sponsor-neon: dep shader-smoke-ring
 sponsor-orcdev: DIVERGED dither-dissolve -> bundling local copy
 sponsor-orcdev: dep shader-dithering
 sponsor-reactbits: DIVERGED focus-pull -> bundling local copy
@@ -382,6 +416,7 @@ sponsor-reactbits: dep shader-dithering
 sponsor-reui: DIVERGED focus-pull -> bundling local copy
 sponsor-reui: DIVERGED icon-moon -> bundling local copy
 sponsor-reui: DIVERGED icon-rocket -> bundling local copy
+sponsor-reui: DIVERGED icon-scatter -> bundling local copy
 sponsor-reui: DIVERGED icon-search -> bundling local copy
 sponsor-reui: DIVERGED icon-trophy -> bundling local copy
 sponsor-reui: DIVERGED icon-zap -> bundling local copy
@@ -403,7 +438,6 @@ sponsor-reui: dep icon-trending-up
 sponsor-reui: dep shader-simplex-noise
 sponsor-reui: dep shader-smoke-ring
 sponsor-reui: dep shared-axis-z
-sponsor-reui: unpublished icon-scatter.tsx -> bundled
 sponsor-shadcn-ui-kit: DIVERGED focus-pull -> bundling local copy
 sponsor-shadcn-ui-kit: DIVERGED kinetic-center-build -> bundling local copy
 sponsor-shadcn-ui-kit: DIVERGED line-by-line-slide -> bundling local copy
@@ -415,25 +449,28 @@ tegami: DIVERGED blur-in -> bundling local copy
 tegami: dep remocn-ui
 tegami: dep strikethrough-replace
 tegami: unpublished use-blur-in-transition.ts -> bundled
+transition-lab: DIVERGED slide-swap -> bundling local copy
+transition-lab: DIVERGED spring-settle -> bundling local copy
+transition-lab: unpublished transition-rail.tsx -> bundled
 typography: DIVERGED blur-out-up -> bundling local copy
 typography: DIVERGED bottom-up-letters -> bundling local copy
+typography: DIVERGED caret-wipe -> bundling local copy
 typography: DIVERGED focus-blur-resolve -> bundling local copy
 typography: DIVERGED kinetic-center-build -> bundling local copy
 typography: DIVERGED line-by-line-slide -> bundling local copy
 typography: DIVERGED mask-reveal-up -> bundling local copy
 typography: DIVERGED per-character-rise -> bundling local copy
+typography: DIVERGED per-word-crossfade -> bundling local copy
 typography: DIVERGED scale-down-fade -> bundling local copy
+typography: DIVERGED short-slide-down -> bundling local copy
 typography: DIVERGED short-slide-right -> bundling local copy
 typography: DIVERGED soft-blur-in -> bundling local copy
 typography: DIVERGED spring-scale-in -> bundling local copy
 typography: DIVERGED top-down-letters -> bundling local copy
 typography: dep fade-through
 typography: dep micro-scale-fade
-typography: dep per-word-crossfade
 typography: dep remocn-ui
 typography: dep shader-simplex-noise
 typography: dep shader-smoke-ring
 typography: dep shared-axis-y
 typography: dep shared-axis-z
-typography: dep short-slide-down
-typography: unpublished caret-wipe.tsx -> bundled

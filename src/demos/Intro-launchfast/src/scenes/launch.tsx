@@ -122,7 +122,7 @@ export const Launch: React.FC<SceneProps> = ({ local, dwell, lead }) => {
           })}
 
           <Words
-            text="Deploy where your users are."
+            text="Деплой where your users are."
             at={lead + 16}
             local={local}
             size={52}

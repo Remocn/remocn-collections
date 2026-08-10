@@ -40,6 +40,7 @@
   ],
   "exclude": [
     "node_modules",
-    "remotion.config.ts"
+    "remotion.config.ts",
+    "src/demos/*/registry"
   ]
 }

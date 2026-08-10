@@ -375,10 +375,11 @@ export const TransitionLabDemo: React.FC<TransitionLabProps> = (props) => {
   const railConfig = { slide: slideCfg, settle: cfg };
 
   // solo modes force every boundary onto one grammar for isolated tuning
-  const scenes =
-    cfg.mode === "mixed"
-      ? SCENES
-      : SCENES.map((s) => ({ ...s, transition: cfg.mode }));
+  // (hoisted to a const so the narrowing survives the .map closure)
+  const soloMode = cfg.mode === "mixed" ? null : cfg.mode;
+  const scenes = soloMode
+    ? SCENES.map((s) => ({ ...s, transition: soloMode }))
+    : SCENES;
 
   const timeline = railTimeline(frame, scenes, railConfig, {
     loop: true,
